@@ -1,6 +1,6 @@
 
-**Segurança**
+**Segurança** <br>
 
 
-Brasil:  aka.ms/reportscambr
-Portugal:  aka.ms/reportscampt
+Brasil:  aka.ms/reportscambr <br>
+Portugal:  aka.ms/reportscampt <br>
