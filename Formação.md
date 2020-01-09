@@ -3,7 +3,12 @@
 
 1 - [Formação em Redes de Computadores - Módulo 1 ](https://www.udemy.com/course/redes-de-computadores-modulo-1/) <br>
 2 - [Formação em Redes de Computadores Módulo 2 ](https://www.udemy.com/course/redes-de-computadores-modulo-2/) <br>
-3 - [Redes Wireless - Curso Avançado Profissional (Site Survey) ](https://www.udemy.com/course/redes-wireless-curso-avancado/) <br>
+0 - [Redes Wireless - Começando - Modulo 0](https://www.udemy.com/course/redes-wi-fi-comecando/) <br>
+0 - [Redes Wireless - Curso Básico Profissional - Modulo 1](https://www.udemy.com/course/wi-fi-curso-basico-profissional/) <br>
+0 - [Redes Wireless - Curso Intermediário Profissional - Modulo 2](https://www.udemy.com/course/wi-fi-novas-tecnologias/) <br>
+0 - [Redes Wireless - Pré-Intermediário (Troubleshooting) - Modulo 3 ](https://www.udemy.com/course/redes-wireless-troubleshooting/) <br>
+0 - [Redes Wireless - Curso Avançado Profissional (Site Survey) - Modulo 4 ](https://www.udemy.com/course/redes-wireless-curso-avancado/) <br>
+0 - [Redes Wireless - Curso Avançado Profissional (Gerenciamento) - Modulo 5 ](https://www.udemy.com/course/redes-wireless-gerenciamento/) <br>
 4 - [Redes TCP/IP ](https://www.udemy.com/course/redes-tcpip/) <br>
 5 - [SSL Complete Guide 2019: HTTP to HTTPS ](https://www.udemy.com/course/ssl-complete-guide/) <br>
 6 - [Master Network Automation with Python for Network Engineers](https://www.udemy.com/course/master-python-network-automation-for-network-engineers/) <br>
