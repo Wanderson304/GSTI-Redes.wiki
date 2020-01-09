@@ -13,4 +13,5 @@
 5 - [SSL Complete Guide 2019: HTTP to HTTPS ](https://www.udemy.com/course/ssl-complete-guide/) <br>
 6 - [Master Network Automation with Python for Network Engineers](https://www.udemy.com/course/master-python-network-automation-for-network-engineers/) <br>
 
-7 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/) <br>
+7 - [Preparatório Mikrotik MTCNA](https://www.udemy.com/course/preparatorio-mtcna/) <br>
+8 - [Curso completo de Mikrotik RouterOS! Do simples ao avançado! ](https://www.udemy.com/course/curso-completo-de-mikrotik-do-basico-ao-profissional/) <br>
