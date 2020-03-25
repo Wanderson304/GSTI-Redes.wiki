@@ -1,2 +1,28 @@
 
 **Comandos do dia a dia**
+
+**Configuração de rede:** <br>
+
+**IP** – Endereço contendo 4 Octetos que identifica o computador em uma rede. <br>
+**Máscara** - Identifica a classe do IP usado, na verdade indica a quantidade de computadores que<br>
+podem ser configurados em uma rede contínua.<br>
+**Gateway** – identifica o endereço do equipamento que é a saída da rede para se comunicar com a <br>
+Internet ou outras redes da empresa, pode ser um servidor Proxy ou um roteador. <br>
+**DNS** – Endereço do servidor de DNS (servidor de nomes) para facilitar o encontro de outros <br>
+computadores na rede ou na Internet. <br>
+
+**Configurando e Solucionando problemas IPv4** <br>
+
+Comandos importantes no Windows para verificar a configuração da rede:<br>
+**IPCONFIG**– Visualiza informações de interfaces e IP da máquina <br>
+**IPCONFIG /ALL** – Visualização completa <br>
+**IPCONFIG / FLUSHDNS** – Limpa o CACHE DNS da máquina <br>
+**IPCONFIG /RELEASE** – Limpa a configuração IP da máquina via DHCP <br>
+**IPCONFIG /RENEW**– Renova a configuração via DHCP <br>
+**PING <ip>** – Testa a conectividade entre computadores <br>
+**PING <ip>** – T – Testa de forma contínua <br>
+**TRACERT <ip>** – Testa a rota utilizada para se conectar a um outro computador <br>
+**ARP** –a – Resolve endereçamento IP /MAC
+
+**Endereço APIPA** - 169.254.x.x/16 <br>
+**LoopBack** – 127.0.0.1 <br>
