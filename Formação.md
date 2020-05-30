@@ -17,7 +17,6 @@
 9 - [Redes Wireless - Curso Avançado Profissional (Gerenciamento) - Modulo 5 ](https://www.udemy.com/course/redes-wireless-gerenciamento/) <br>
 
 **Em observação** <br>
-10 - [SSL Complete Guide 2019: HTTP to HTTPS ](https://www.udemy.com/course/ssl-complete-guide/) - **Fora de roteiro** <br>
 11 - [Master Network Automation with Python for Network Engineers](https://www.udemy.com/course/master-python-network-automation-for-network-engineers/) <br>
 
 12 - [Preparatório Mikrotik MTCNA](https://www.udemy.com/course/preparatorio-mtcna/) <br>
