@@ -8,3 +8,6 @@
 [Comandos de rede cmd - ping, tracert, pathping e arp](https://www.youtube.com/watch?v=6vFtsXJ1eTI) - OK<br>
 [X WTR do PoP-BA: Troubleshooting de Redes, Computadores e Sistemas](https://www.youtube.com/watch?v=EnqN3Tf3EPc) - OK <br>
 [Caso de Estudo de Troubleshooting de Redes](https://www.youtube.com/watch?v=fOmiTi6VtgY) - OK <br>
+
+[Sete comandos para realizar troubleshooting de redes](https://thiagoti.wordpress.com/2013/07/16/sete-comandos-para-realizar-troubleshooting-de-redes/) <br>
+[Solução de problemas avançada de conectividade de rede sem fio](https://docs.microsoft.com/pt-br/windows/client-management/advanced-troubleshooting-wireless-network-connectivity) <br>
