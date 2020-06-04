@@ -29,3 +29,6 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 
 **Exibir tabela de rotiamento do computador (Dos)
 - route print <br>
+
+**Exibir tabela ARP <br>
+- arp -a <br>
