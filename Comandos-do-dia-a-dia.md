@@ -26,3 +26,6 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 
 **Endereço APIPA** - 169.254.x.x/16 <br>
 **LoopBack** – 127.0.0.1 <br>
+
+**Exibir tabela de rotiamento do computador (Dos)
+- route print <br>
