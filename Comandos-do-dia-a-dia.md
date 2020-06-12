@@ -38,5 +38,10 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 
 **Ping determinando o tamanho do MTU - Determinando a quantidade de bytes** <br>
 **Um MTU por padrão é enviado com 1500 Bytes, mas pode ser alterado** <br>
-**l - Letra L** <br>
-ping l [1500] www.google.com.br <br>
+**-l - Letra L** <br>
+
+**Evio com fragmentação** <br>
+ping -l [1500] www.google.com.br <br>
+
+**Evio sem fragmentação** <br>
+ping -l -f [1500] www.google.com.br <br>
