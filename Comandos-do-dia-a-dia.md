@@ -44,4 +44,4 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 ping -l [1500] www.google.com.br <br>
 
 **Evio sem fragmentação** <br>
-ping -l -f [1500] www.google.com.br <br>
+ping -l [1500] -f www.google.com.br <br>
