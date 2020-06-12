@@ -27,11 +27,16 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 **Endereço APIPA** - 169.254.x.x/16 <br>
 **LoopBack** – 127.0.0.1 <br>
 
-**Exibir tabela de rotiamento do computador (Dos)
+**Exibir tabela de rotiamento do computador (Dos) <br>
 - route print <br>
 
 **Exibir tabela ARP <br>
 - arp -a <br>
 
-**Descobrir o MTU da interface**
+**Descobrir o MTU da interface** <br>
 - netsh interface ipv4 show subinterfaces <br>
+
+**Ping determinando o tamanho do MTU - Determinando a quantidade de bytes** <br>
+**Um MTU por padrão é enviado com 1500 Bytes, mas pode ser alterado** <br>
+**l - Letra L** <br>
+ping l [1500] www.google.com.br <br>
