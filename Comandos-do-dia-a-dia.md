@@ -33,6 +33,9 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 **Exibir tabela ARP <br>
 - arp -a <br>
 
+**Limpar cache tabela ARP <br>
+- arp -d <br>
+
 **Descobrir o MTU da interface** <br>
 - netsh interface ipv4 show subinterfaces <br>
 
