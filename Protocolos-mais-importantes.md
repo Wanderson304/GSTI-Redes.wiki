@@ -8,3 +8,4 @@
 [Protocolos de Rede: O Que São, Como Funcionam e Tipos de Protocolos de Internet](https://www.weblink.com.br/blog/tecnologia/conheca-os-principais-protocolos-de-internet/) <br>
 [Conheça os principais protocolos de rede e seus usos!](https://www.opservices.com.br/protocolos-de-rede/) <br>
 [Serviços clássicos de Rede: HTTP, HTTPS, FTP, TFTP, Telnet, SSH, Syslog, SNMP e DNS](https://www.youtube.com/watch?v=IlqLhdsHTPA&feature=youtu.be) <br>
+[Protocolos - Vídeo](https://www.youtube.com/watch?v=031c04syZLs) <br>
