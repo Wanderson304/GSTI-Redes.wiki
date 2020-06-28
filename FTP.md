@@ -1,3 +1,3 @@
 **FTP**
 
-[Filezilla](https://filezilla-project.org/) - Transferência de arquivo <br>
+[Filezilla](https://filezilla-project.org/) - Transferência de arquivo via FTP <br>
