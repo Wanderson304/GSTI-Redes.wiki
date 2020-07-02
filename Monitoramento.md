@@ -1,6 +1,6 @@
 **Monitoramento**
 
 [Wireshark para iniciantes](https://www.dltec.com.br/curso/redes/wireshark-para-iniciantes) <br>
-[Curso Profissional sobre Wireshark](https://www.udemy.com/course/curso-profissional-sobre-wireshark/) <br>
 [Wireshark Analisando Tráfego](https://www.udemy.com/course/wireshark-analisando-trafego/) <br>
+[Curso Profissional sobre Wireshark](https://www.udemy.com/course/curso-profissional-sobre-wireshark/) <br>
 
