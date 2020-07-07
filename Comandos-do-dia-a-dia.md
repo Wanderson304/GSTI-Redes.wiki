@@ -11,6 +11,18 @@ Internet ou outras redes da empresa, pode ser um servidor Proxy ou um roteador. 
 **DNS** – Endereço do servidor de DNS (servidor de nomes) para facilitar o encontro de outros <br>
 computadores na rede ou na Internet. <br>
 
+
+
+**Redefinição básica das configurações de rede** <br>
+
+ipconfig /release <Enter> <br>
+ipconfig /renew <Enter> <br>
+ipconfig /flushdns <Enter> <br>
+ipconfig /registerdns <Enter> <br>
+nbtstat -rr <Enter> <br>
+netsh int ip reset all <Enter> <br>
+netsh winsock reset <Enter> <br>
+
 **Configurando e Solucionando problemas IPv4** <br>
 
 Comandos importantes no Windows para verificar a configuração da rede:<br>
