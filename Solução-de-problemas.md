@@ -15,10 +15,10 @@
 
 **Check list para problemas de redes**
 
-A primeira coisa a se verificar é o cabo de rede, pois os problemas físicos no cabo são muito comuns. Você pode utilizar um testador simples de cabos ou <br> simplesmente pegar esse cabo suspeito e colocar em um ponto que você tem 100% de certeza que esteja funcionando, se ao conectar o cabo ele funcionar<br> com certeza não será o cabo o problema. <br>
-Não é o cabo? Faça um ping para 127.0.0.1 que é a loopback do computador, se ele responder você garante que não tem problemas no driver. Se sua rede for <br> IPv6 o ping deve ser dado para o endereço ::1.
-Com o ipconfig /all ou os comandos do Linux (ifconfig) verifique as configurações da placa de rede, pois se forem manuais (IP Fixo) você pode ter errado <br>algum parâmetro como gateway, máscara ou DNS.
-Utilize o ipconfig ou os comandos do Linux mostrados e verifique qual seu gateway para realizar um ping para ele. <br>
+A primeira coisa a se **verificar é o cabo de rede**, pois os problemas físicos no cabo são muito comuns. Você pode utilizar um testador simples de cabos ou <br> simplesmente pegar esse cabo suspeito e colocar em um ponto que você tem 100% de certeza que esteja funcionando, se ao conectar o cabo ele funcionar<br> com certeza não será o cabo o problema. <br>
+Não é o cabo? **Faça um ping para 127.0.0.1 que é a loopback do computador**, **se ele responder você garante que não tem problemas no driver**. Se sua rede for <br> IPv6 o ping deve ser dado para o endereço ::1.
+Com o** ipconfig /all** ou os **comandos do Linux (ifconfig)** verifique as configurações da placa de rede, pois se forem manuais (IP Fixo) você pode ter errado <br>algum parâmetro como gateway, máscara ou DNS.
+Utilize o **ipconfig** ou os comandos do Linux mostrados e verifique qual seu gateway para realizar um ping para ele. <br>
 Se o gateway responder procure pingar o DNS, pois ele é quem resolve os nomes de Internet. <br>
 Com esse passo a passo você consegue identificar onde está a maior parte dos problema e ir até essa fonte, procure sempre isolar o problema para saber <br>onde atacar para a resolução. <br>
 
