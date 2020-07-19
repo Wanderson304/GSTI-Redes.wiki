@@ -5,3 +5,4 @@
 [Ipconfig](http://www.bosontreinamentos.com.br/redes-computadores/utilitario-de-diagnostico-de-rede-ipconfig/) - Utilitário de diagnóstico de rede do Windows <br>
 [Kit de ferramentas site24x7](https://www.site24x7.com/pt/tools.html) - Ferramentas gratuitas de rede e engenharia de confiabilidade
 de sites: <br>
+[Fast](https://fast.com/) - Medir velocidade da internet <br>
