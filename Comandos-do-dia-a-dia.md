@@ -66,3 +66,6 @@ NbtStat -n <br>
 
 **Exibir quantos nomes NetBIOS o dispositivo conseguiu resolver recentemente** <br>
 NbtStat -r <br>
+
+**Exibir o Hostname do dispositivo** <br>
+Hostname <br>
