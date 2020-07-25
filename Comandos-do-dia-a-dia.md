@@ -35,7 +35,8 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 **PING <ip>** – T – Testa de forma contínua <br>
 **TRACERT <ip>** – Testa a rota utilizada para se conectar a um outro computador <br>
 **PathPing** - Recursos do PING e TRACERT com estatísticas mais detalhadas <br>
-**ARP** –a – Resolve endereçamento IP /MAC
+**ARP** –a – Resolve endereçamento IP /MAC <br>
+**NetDiag** - Bateria de diagnostico de rede** <br>
 
 **Endereço APIPA** - 169.254.x.x/16 <br>
 **LoopBack** – 127.0.0.1 <br>
