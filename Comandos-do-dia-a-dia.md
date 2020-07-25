@@ -60,3 +60,9 @@ ping -l [1500] www.google.com.br <br>
 
 **Evio sem fragmentação** <br>
 ping -l [1500] -f www.google.com.br <br>
+
+**Exibir os nomes NetBIOS que estão em uso por um dispositiv** <br>
+NbtStat -n <br>
+
+**Exibir quantos nomes NetBIOS o dispositivo conseguiu resolver recentemente** <br>
+NbtStat -r <br>
