@@ -70,5 +70,5 @@ NbtStat -r <br>
 **Exibir o Hostname do dispositivo** <br>
 Hostname <br>
 
-**Exibir nome e IP do dominior associados ao dispositivo** <br>
+**Exibir endereço e IP do servidor associados ao dispositivo** <br>
 NSLookup <br>
