@@ -28,7 +28,7 @@ netsh winsock reset <Enter> <br>
 Comandos importantes no Windows para verificar a configuração da rede:<br>
 **IPCONFIG**– Visualiza informações de interfaces e IP da máquina <br>
 **IPCONFIG /ALL** – Visualização completa <br>
-**IPCONFIG / displaydns** - Exibe o cache de resolução de hosts <br>
+**IPCONFIG / displaydns** - Exibe o cache de resolução de hosts (DNS)<br>
 **IPCONFIG / FLUSHDNS** – Limpa o CACHE DNS da máquina <br>
 **IPCONFIG /RELEASE** – Limpa a configuração IP da máquina via DHCP <br>
 **IPCONFIG /RENEW**– Renova a configuração via DHCP <br>
