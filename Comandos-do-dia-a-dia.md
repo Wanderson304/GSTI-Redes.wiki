@@ -41,7 +41,7 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 **NetDiag** - Bateria de diagnostico de rede** <br>
 
 **Endereço APIPA** - 169.254.x.x/16 <br>
-**LoopBack [endereço]** – Deve retornar o IP do Host <br>
+**LoopBack [endereço]** – Deve retornar o IP do endereço ou endereço do IP  <br>
 
 **Exibir tabela de rotiamento do computador (Dos) <br>
 - route print <br>
