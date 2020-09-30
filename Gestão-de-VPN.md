@@ -10,8 +10,8 @@
 **Artigos**
 
 [Diferentes tipos de VPNs e quando usá-los](https://pt.vpnmentor.com/blog/diferentes-tipos-de-vpns-e-quando-usa-los/#:~:text=Em%20termos%20simples%2C%20as%20VPNs,para%20criar%20uma%20rede%20segura.) <br>
-[O que é VPN site-to-site ?](https://www.dallasolucoes.com.br/vpn-client-to-site-ou-site-to-site-qual-o-melhor/) <br>
-[O que é VPN site-to-client ?](https://www.dallasolucoes.com.br/vpn-client-to-site-ou-site-to-site-qual-o-melhor/) <br>
+[O que é VPN site-to-site ?](https://ostec.blog/acesso-remoto-seguro/vpn-client-aplicacoes#:~:text=Client%20to%20Site%20(ou%20Remote,conex%C3%B5es%20remotas%20entre%20redes%20inteiras.) )<br>
+[O que é VPN site-to-client ?](https://ostec.blog/acesso-remoto-seguro/vpn-client-aplicacoes#:~:text=Client%20to%20Site%20(ou%20Remote,conex%C3%B5es%20remotas%20entre%20redes%20inteiras.) )<br>
 
 
 
