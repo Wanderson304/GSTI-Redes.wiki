@@ -13,5 +13,5 @@
 **Treinamentos**
 
 1 - [SSL Complete Guide 2020: HTTP to HTTPS](https://www.udemy.com/course/ssl-complete-guide/) <br>
-2 - [Certificado SSL WordPress: de HTTP a HTTPS para siempre](https://www.udemy.com/course/certificado-ssl-wordpress-http-https-gratis-certificadossl/) <br> <br>
+2 - [Certificado SSL WordPress: de HTTP a HTTPS para siempre](https://www.udemy.com/course/certificado-ssl-wordpress-http-https-gratis-certificadossl/) <br> 
 3 - [Setting up Cloudflare for website security and performance](https://www.udemy.com/course/setting-up-cloudflare-for-website-security-and-performance/) <br>
