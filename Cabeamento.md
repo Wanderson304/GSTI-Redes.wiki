@@ -11,3 +11,10 @@
 
 [Categoria de cabos](https://pt.wikipedia.org/wiki/Cabo_de_par_tran%C3%A7ado) <br>
 [QUAL CABO DE REDE USAR?](https://www.youtube.com/watch?v=PYL9_ejeeD4) <br>
+[Cabos de rede influenciam na velocidade da internet? Entenda!](https://www.ispblog.com.br/2016/06/27/cabos-de-rede-influenciam-na-velocidade-da-internet-entenda/)<br>
+
+**Normas padrões/Padrões/Velocidade** <br>
+
+[Confira as normas de cabeamento estruturado](https://www.inforrede.com.br/normas-de-cabeamento-estruturado/) <br>
+[Cabo RJ-45 tem diferentes tipos e velocidades; veja o que muda](https://www.techtudo.com.br/listas/2018/03/cabo-rj-45-tem-diferentes-tipos-e-velocidades-veja-o-que-muda.ghtml) <br>
+[DIFERENÇAS ENTRE CAT5, CAT5E, CAT6, CAT6A E CAT7](http://blog.protecsegsistemas.com.br/2018/10/31/diferencas-entre-cat5-cat5e-cat6-cat6a-e-cat7/) <br> 
