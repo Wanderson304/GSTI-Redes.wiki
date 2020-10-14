@@ -10,3 +10,4 @@
 **Outros**
 
 [Categoria de cabos](https://pt.wikipedia.org/wiki/Cabo_de_par_tran%C3%A7ado) <br>
+[QUAL CABO DE REDE USAR?](https://www.youtube.com/watch?v=PYL9_ejeeD4) <br>
