@@ -18,3 +18,6 @@
 [Confira as normas de cabeamento estruturado](https://www.inforrede.com.br/normas-de-cabeamento-estruturado/) <br>
 [Cabo RJ-45 tem diferentes tipos e velocidades; veja o que muda](https://www.techtudo.com.br/listas/2018/03/cabo-rj-45-tem-diferentes-tipos-e-velocidades-veja-o-que-muda.ghtml) <br>
 [DIFERENÇAS ENTRE CAT5, CAT5E, CAT6, CAT6A E CAT7](http://blog.protecsegsistemas.com.br/2018/10/31/diferencas-entre-cat5-cat5e-cat6-cat6a-e-cat7/) <br> 
+
+[Saiba tudo sobre velocidade de internet: dicas!](https://podecomparar.com.br/telecom/blog/conexao/saiba-tudo-sobre-velocidade-internet) <br>
+[Tipos e Velocidades de Conexão à Internet no Brasil – 2012/2013](https://www.clubedohardware.com.br/artigos/redes/tipos-e-velocidades-de-conex%C3%A3o-%C3%A0-internet-no-brasil-2012-2013-r36259/) <br>
