@@ -1,7 +1,7 @@
 **Sub-redes**
 
 [Cálculo de sub-rede TCP/IPv4](https://www.youtube.com/watch?v=GGmhv1Wz6fc) - OK<br>
-[ENDEREÇAMENTO IPV4 E CLASSES](https://www.dltec.com.br/curso/redes/enderecamento-ipv4-e-classes) <br>
-[CÁLCULO DE SUB-REDES NINJA](https://www.dltec.com.br/curso/redes/calculo-de-sub-redes-ninja) <br>
+[ENDEREÇAMENTO IPV4 E CLASSES](https://www.dltec.com.br/curso/redes/enderecamento-ipv4-e-classes) - OK <br>
+[CÁLCULO DE SUB-REDES NINJA](https://www.dltec.com.br/curso/redes/calculo-de-sub-redes-ninja) - OK <br>
 [LAB. REDES - Segmentação de Redes - Parte 1](https://www.youtube.com/watch?v=sJOnTES8Ll0) - OK<br>
 [LAB. REDES - Segmentação de Redes - Parte 2](https://www.youtube.com/watch?v=53p3eZfF-Vw) <br>
