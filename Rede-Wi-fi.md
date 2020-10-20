@@ -7,3 +7,4 @@
 **Outros**
 
 [Ekahau Heatmapper](https://itigic.com/pt/best-wifi-heat-maps-software-windows-mobile-apps/) - Mapeamento de rede sem fio <br>
+[Evitar conflito entre Wi-fil](https://igscomputers.co.uk/how-to-choose-the-right-wi-fi-channel-and-avoid-interference/) <br>
