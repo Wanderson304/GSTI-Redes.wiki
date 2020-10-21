@@ -5,3 +5,4 @@
 [CÁLCULO DE SUB-REDES NINJA](https://www.dltec.com.br/curso/redes/calculo-de-sub-redes-ninja) - OK <br>
 [LAB. REDES - Segmentação de Redes - Parte 1](https://www.youtube.com/watch?v=sJOnTES8Ll0) - OK<br>
 [LAB. REDES - Segmentação de Redes - Parte 2](https://www.youtube.com/watch?v=53p3eZfF-Vw) <br>
+[Cálculo de redes, rede, host e broadcast](https://www.youtube.com/watch?v=LQsBRtoLbOw) <br>
