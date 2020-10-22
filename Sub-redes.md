@@ -1,5 +1,6 @@
 **Sub-redes**
 
+[Aulão Sub-rede](https://www.youtube.com/watch?v=9ZYUFAwy81Y&fbclid=IwAR1UURdwVFQxlOAIa3KZ5G-AiOxtZ8M2JpJBY6qSFk72vJzT4OMSPadlm8U) <br>
 [Cálculo de sub-rede TCP/IPv4](https://www.youtube.com/watch?v=GGmhv1Wz6fc) - OK<br>
 [ENDEREÇAMENTO IPV4 E CLASSES](https://www.dltec.com.br/curso/redes/enderecamento-ipv4-e-classes) - OK <br>
 [CÁLCULO DE SUB-REDES NINJA](https://www.dltec.com.br/curso/redes/calculo-de-sub-redes-ninja) - OK <br>
