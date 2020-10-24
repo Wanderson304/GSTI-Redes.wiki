@@ -6,3 +6,4 @@
 [Kit de ferramentas site24x7](https://www.site24x7.com/pt/tools.html) - Ferramentas gratuitas de rede e engenharia de confiabilidade
 de sites: <br>
 [Fast](https://fast.com/) - Medir velocidade da internet <br>
+[Black list, DNS e outros](https://www.meuip.com.br/tools-calc-ip) <br>
