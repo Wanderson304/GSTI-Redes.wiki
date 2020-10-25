@@ -6,3 +6,9 @@ Link Dedicado ou banda larga? Um Link Dedicado, também conhecido como IP dedica
 
 
 [Calculo de link](http://manual.tmsoft.com.br/?open=redes/calculo_link.htm)
+[Balanceamento de Links: Tudo que você precisa saber!](https://blog.starti.com.br/balanceamento-de-links/) <br>
+[30 ago Redundância automática de links para incrementar a disponibilidade da internet (failover)](https://ostec.blog/seguranca-perimetro/redundancia-automatica-failover) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
