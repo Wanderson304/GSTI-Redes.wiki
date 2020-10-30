@@ -10,6 +10,9 @@
 
 **Observações**
 
+- Monitoramento<br>
+
+[solarwinds](https://www.solarwinds.com/pt/free-tools/free-network-tools) <br>
 - Foco no monitoramento de Link de internet
 
 
