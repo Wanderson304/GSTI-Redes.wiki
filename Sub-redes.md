@@ -14,3 +14,4 @@
 [Funções para converter binário em decimal / decimal em binário](https://www.aprenderexcel.com.br/2014/tutoriais/conversao-de-bases-no-excel) <br>
 [Exercício de Cálculo de SubRede IPv4 Classe C no Excel - http://aulaead.com - Aula 9.1](https://www.youtube.com/watch?v=p_xVt5KerKU) <br>
 [Ferramenta para criar Sub-redes Site4](https://www.site24x7.com/pt/tools/ipv4-sub-rede-calculadora.html) <br>
+[Calculadora On-line - CONVERTER DECIMAL/BINARIO - BINARIO/DECIMAL](https://clevert.com.br/t/pt-br/base-convert) <br>
