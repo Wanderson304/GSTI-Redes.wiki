@@ -8,3 +8,9 @@
 [LAB. REDES - Segmentação de Redes - Parte 1](https://www.youtube.com/watch?v=sJOnTES8Ll0) - OK<br>
 [LAB. REDES - Segmentação de Redes - Parte 2](https://www.youtube.com/watch?v=53p3eZfF-Vw) <br>
 [Cálculo de redes, rede, host e broadcast](https://www.youtube.com/watch?v=LQsBRtoLbOw) <br>
+
+**Planilhas e ferramentas**
+
+[Funções para converter binário em decimal / decimal em binário](https://www.aprenderexcel.com.br/2014/tutoriais/conversao-de-bases-no-excel) <br>
+[Exercício de Cálculo de SubRede IPv4 Classe C no Excel - http://aulaead.com - Aula 9.1](https://www.youtube.com/watch?v=p_xVt5KerKU) <br>
+[Ferramenta para criar Sub-redes Site4](https://www.site24x7.com/pt/tools/ipv4-sub-rede-calculadora.html) <br>
