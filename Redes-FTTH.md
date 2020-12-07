@@ -1,7 +1,15 @@
 **Redes FTTH**
 
-[Curso de Fibra Óptica](https://www.youtube.com/watch?v=zi5G-Tlpia4&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ) <br>
-[]() <br>
+1 - [Curso de Fibra Óptica](https://www.youtube.com/watch?v=zi5G-Tlpia4&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ) <br>
+2 - [MEU 1º PROJETO DE FIBRA - 5 Dicas essenciais que todo Projetista de Redes Ópticas Deveria Saber!](https://www.youtube.com/watch?v=hAVY8iTIcPo) <br>
+3 - [Soluções para Provedores - REDE Fibra Óptica, Gpon , Epon (Intelbras)](https://www.youtube.com/watch?v=jrva1qKQcwM) <br>
+4 - [O Segredo para Criar Projetos FTTH no AutoCAD | THIAGO BUENANO](https://www.youtube.com/watch?v=f0KHGhnpRcc) <br>
+5 - [A diferença entre Planejamento e Projeto de Redes FTTH](https://www.youtube.com/watch?v=0Q2ftvNm-1o) <br>
+6 - [[LIVE] - Como Documentar e Organizar sua rede FTTH em Home Office](https://www.youtube.com/watch?v=BvY3hZWipxk) <br>
+7 - [O método 3P's de Planejamento e Projeto de Redes FTTH](https://www.youtube.com/watch?v=E15vOA9LtBo) <br>
+8  -[4 Passos para se tornar um Projetista de Redes Ópticas](https://www.youtube.com/watch?v=vgooWkScw8Y) <br>
+9 - [PROJETOS DE FIBRA ÓPTICA | COMO PROJETAR COM CUSTOS OTIMIZADOS](https://www.youtube.com/watch?v=2_0K5xTvsBs) <br>
+10 -[Projetos FTTH no Google Earth na Prática](https://www.youtube.com/watch?v=WVH51q7NkTE) <br>
 []() <br>
 []() <br>
 
