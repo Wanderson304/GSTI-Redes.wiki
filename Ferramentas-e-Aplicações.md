@@ -1,7 +1,7 @@
 **Ferramentas e Aplicações** 
 
-[mxtoolbox](https://mxtoolbox.com/DnsLookup.aspx) <br> 
-[Whois](https://www.whois.com/) <br>
+[mxtoolbox](https://mxtoolbox.com/DnsLookup.aspx) - Kit Ferramenta de DNS <br> 
+[Whois](https://www.whois.com/) - Ferramenta de conexão PARA RESOLVER DNS <br>
 [PackETH](http://packeth.sourceforge.net/packeth/Home.html) - Software para gerar e enviar pacotes de rede diversos <br>
 [Wireshark](https://www.wireshark.org/) - Capitura de dados de redes<br>
 [Ipconfig](http://www.bosontreinamentos.com.br/redes-computadores/utilitario-de-diagnostico-de-rede-ipconfig/) - Utilitário de diagnóstico de rede do Windows <br>
