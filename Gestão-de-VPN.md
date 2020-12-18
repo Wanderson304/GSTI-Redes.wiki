@@ -7,6 +7,7 @@
 1 - [Curso OpenVPN](https://www.youtube.com/watch?v=MYHnsqLxVA4&list=PLlCcEpM_-A5KkK35IWc6QY8jocRWLA9eq) <br>
 2 - [VPN Cliente/Servidor com OpenVPN](https://www.youtube.com/watch?v=QCkBGwGm93o) <br>
 3 - [Servidor VPN com OpenVPN](https://www.udemy.com/course/servidor-openvpn/) <br>
+4 - [VPN Cliente/Servidor com OpenVPN](https://www.youtube.com/watch?v=QCkBGwGm93o) <br>
 4- [Curso prático de VPN com WireGuard® + 3 topologias](https://www.udemy.com/course/wireguard/) <br>
 
 []() <br>
