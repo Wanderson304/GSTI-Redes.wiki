@@ -11,3 +11,4 @@ de sites: <br>
 [Black list, DNS e outros](https://www.meuip.com.br/tools-calc-ip) <br>
 [Ferramenta de conexão de Redes e Banco](https://bytutorial.com/web-tools/test-sql-connectivity) <br>
 [Google Pagespeed](https://developers.google.com/speed/pagespeed/insights/?hl=pt-br) - Analisar velocidade do site <br>
+[Calculadora de rede para IPV4](https://www.site24x7.com/pt/tools/ipv4-sub-rede-calculadora.html) <br>
