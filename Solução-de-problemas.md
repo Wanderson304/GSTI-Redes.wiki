@@ -29,7 +29,7 @@ Com esse passo a passo você consegue identificar onde está a maior parte dos p
 [Testando a conectividade de porta com Telnet (2015980)](https://kb.vmware.com/s/article/2015980?lang=pt_PT) <br> 
 [Como utilizar o Telnet](https://ajuda.locaweb.com.br/wiki/como-utilizar-o-telnet/) <br>
 [Como usar o Iperf para testes em redes](https://www.youtube.com/watch?v=-rZmfBtTqA8) <br>
-
+[Telnet como instalar e usar no windows](https://educoutinho.com.br/windows/telnet-como-instalar-e-usar-no-windows/) <br>
 
 
 
