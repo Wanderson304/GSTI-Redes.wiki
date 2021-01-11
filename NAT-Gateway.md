@@ -1,7 +1,7 @@
 **NAT Gateway**
 
 [O que é NAT? Network Address Translation ou Tradução do Endereço de Rede - Equipe Phoenix](https://www.youtube.com/watch?v=V3aCHA7ImmE) - OK <br>
-[NAT (Network Address Translation) - conceitos básicos](https://www.youtube.com/watch?v=Q89r8iBob4M) <br>
+[NAT (Network Address Translation) - conceitos básicos](https://www.youtube.com/watch?v=Q89r8iBob4M) - OK <br>
 [O que é NAT (Network Address Translation)](https://www.youtube.com/watch?v=BSe7EgvDB6Q) <br>
 [Windows Server 2016 - Roteamento e NAT](https://www.youtube.com/watch?v=wSY8-bvkNZ4) <br>
 [Explorando o Windows 2012 - Configurando o NAT](https://www.youtube.com/watch?v=ilkUwa88AIk&t=55s) <br>
