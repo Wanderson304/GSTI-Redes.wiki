@@ -7,4 +7,6 @@
 [Explorando o Windows 2012 - Configurando o NAT](https://www.youtube.com/watch?v=ilkUwa88AIk&t=55s) <br>
 [29 - NAT e Compartilhamento de Internet no Windows Server 2008 R2](https://www.youtube.com/watch?v=5DCBZblbfXA) <br>
 
+Relacionado a [NAT-Gateway](https://github.com/Wanderson304/Windows-Server/wiki/NAT-Gateway) <br>
+
 **Outros**
