@@ -14,7 +14,8 @@
 
 **Outros**
 
-[setup a FREE VPN server in the cloud (AWS)](https://www.youtube.com/watch?v=m-i2JBtG4FE) <br>
+[Setup a FREE VPN server in the cloud (AWS)](https://www.youtube.com/watch?v=m-i2JBtG4FE) <br>
+[AWS - Setup Site-to-Site VPN Connection](https://www.youtube.com/watch?v=kqrWjR2Nn7Q) <br>
 
 
 **Artigos**
