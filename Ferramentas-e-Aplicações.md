@@ -14,3 +14,4 @@ de sites: <br>
 [Calculadora de rede para IPV4](https://www.site24x7.com/pt/tools/ipv4-sub-rede-calculadora.html) <br>
 [Calculadora de rede para IPV4 II](http://jodies.de/ipcalc) <br>
 [Ferramentas para rastrear IP](https://blog.hosts.green/rastrear-ip/) <br>
+[Validar propagação de site e dominio](https://www.whatsmydns.net/) <br>
