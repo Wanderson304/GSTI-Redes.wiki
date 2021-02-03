@@ -8,3 +8,4 @@
 - Subredes/Segmentação
 - Roteamento
 - Protocolo BGP
+- Leia as principais RFC 
