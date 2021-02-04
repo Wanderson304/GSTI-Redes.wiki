@@ -2,6 +2,7 @@
 
 **Mapeamento**
 
+[Net Box](https://netbox.net.br/) <br>
 [Como fazer o mapeamento das redes que não estão sob sua responsabilidade](https://cio.com.br/tendencias/como-fazer-o-mapeamento-das-redes-que-nao-estao-sob-sua-responsabilidade/) <br>
 [Mapear local físico do dos computadores](https://www.hardware.com.br/comunidade/computadores-sala2/1416582/) <br>
 [SoftwareThe Dude](https://mikrotik.com/thedude) <br>
