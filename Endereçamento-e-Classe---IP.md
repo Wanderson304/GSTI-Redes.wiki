@@ -1,8 +1,8 @@
 **Endereçamento e Classe**
 
 [CURSO ONLINE ENDEREÇAMENTO IPV4 E CLASSES](https://www.dltec.com.br/curso/redes/enderecamento-ipv4-e-classes) - OK<br>
-[Plano de endereçamento IP - parte 1](https://www.youtube.com/watch?v=h74MVDgfYV8) <br>
-[Plano de endereçamento IP - parte 2](https://www.youtube.com/watch?v=_JbLr_C-HLk&list=PLQq8-9yVHyOZXb5gM-LZ1rSLfJY3B7JBq) <br>
+[Plano de endereçamento IP - parte 1](https://www.youtube.com/watch?v=h74MVDgfYV8) - OK <br>
+[Plano de endereçamento IP - parte 2](https://www.youtube.com/watch?v=_JbLr_C-HLk&list=PLQq8-9yVHyOZXb5gM-LZ1rSLfJY3B7JBq) - OK <br>
 
 **Outros**
 
