@@ -17,3 +17,4 @@
 [Ferramenta para criar Sub-redes Site4](https://www.site24x7.com/pt/tools/ipv4-sub-rede-calculadora.html) <br>
 [Calculadora On-line - CONVERTER DECIMAL/BINARIO - BINARIO/DECIMAL](https://clevert.com.br/t/pt-br/base-convert) <br>
 [Calculadora On-line - CONVERTER DECIMAL/BINARIO - BINARIO/DECIMAL](https://calculareconverter.com.br/converter-decimal-para-binario/) - II<br>
+[Calculadora On-line - CONVERTER BINARIO/DECIMAL](https://www.to-convert.com/pt/numero/converter-binario-para-decimal.php) <br>
