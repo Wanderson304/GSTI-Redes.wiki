@@ -7,3 +7,4 @@
 **Outros**
 
 [Tabela de endereçamento IP](https://pplware.sapo.pt/tutoriais/networking/classes-de-endereos-ip-sabe-quais-so/#foobox-1/1/redes1.jpg) <br>
+[Endereçamento de IPs especiais](https://www.udemy.com/course/redes-tcpip/learn/lecture/7009106#overview) <br>
