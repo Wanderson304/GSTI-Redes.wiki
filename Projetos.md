@@ -1,10 +1,10 @@
 **Projetos**
 
-[Projeto estruturado de Redes Parte I](https://pt.slideshare.net/bungart?utm_campaign=profiletracking&utm_medium=sssite&utm_source=ssslideview) - **OK** <br>
-[Projeto estruturado de Redes Parte II]() <br>
-[Projeto estruturado de Redes Parte III]() <br>
-[Projeto estruturado de Redes Parte IV]() <br>
-[Projeto estruturado de Redes Parte VI]() <br>
+[Projeto estruturado de Redes Parte I](https://pt.slideshare.net/bungart/projetos-estruturados-de-redes-parte-1-38002117) <br>
+[Projeto estruturado de Redes Parte II](https://pt.slideshare.net/bungart/per-parte-2) <br>
+[Projeto estruturado de Redes Parte III](https://pt.slideshare.net/bungart/per-parte-3) <br>
+[Projeto estruturado de Redes Parte IV](https://pt.slideshare.net/bungart/per-parte-4) <br>
+[Projeto estruturado de Redes Parte V](https://pt.slideshare.net/bungart/per-parte-5) <br>
 [Planejamento e Projeto de Redes de Computadores](https://docente.ifrn.edu.br/diegopereira/disciplinas/2016/planejamento-e-projeto-de-redes-de-computadores) <br>
 
 **Livros**
