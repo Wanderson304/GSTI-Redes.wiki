@@ -11,7 +11,7 @@
 
 [Projeto de Redes de Computadores - Cisco Packet Tracer](https://www.youtube.com/watch?v=Bz3lYEyaKVI) - **OK** <br>
 [Projeto de Redes de Computadores - CISCO PACKET TRACER I](https://www.youtube.com/watch?v=luhyIkmR_wE&t=2s) - **OK** <br>
-[Mini Projeto Cisco Packet Tracer](https://www.youtube.com/watch?v=XHNiQYsMs8g) - ... <br>
+[Mini Projeto Cisco Packet Tracer](https://www.youtube.com/watch?v=XHNiQYsMs8g) - OK <br>
 
 **Livros**
 
