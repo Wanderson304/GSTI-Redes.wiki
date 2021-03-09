@@ -4,7 +4,7 @@
 [Projeto estruturado de Redes Parte II](https://pt.slideshare.net/bungart/per-parte-2) <br>
 [Projeto estruturado de Redes Parte III](https://pt.slideshare.net/bungart/per-parte-3) <br>
 [Projeto estruturado de Redes Parte IV](https://pt.slideshare.net/bungart/per-parte-4) <br>
-[Projeto estruturado de Redes Parte V](https://pt.slideshare.net/bungart/per-parte-5) <br>
+[Projeto estruturado de Redes Parte V](https://pt.slideshare.net/bungart/per-parte-5) - **OK** <br>
 [Planejamento e Projeto de Redes de Computadores](https://docente.ifrn.edu.br/diegopereira/disciplinas/2016/planejamento-e-projeto-de-redes-de-computadores) <br>
 
 **Livros**
