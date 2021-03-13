@@ -16,3 +16,6 @@
 [INSTALAÇÃO DE FIBRA ÓPTICA NA CASA DO CLIENTE | ANDERSON BEZERRA](https://www.youtube.com/watch?v=HXZY0N85umI) <br>
 [COMO FAZER UMA INSTALAÇÃO DE FIBRA OPTICA FTTH FTTX / AO ESTILO LOUCOS DA TELECOM !!](https://www.youtube.com/watch?v=gcDQhJYEcww) <br>
 [Mostrando Provedor FTTH em São Pedro da Aldeia](https://www.youtube.com/watch?v=7YwUf8VrIFU) <br>
+[Quais os componentes que toda rede FTTH deve ter?](https://www.youtube.com/watch?v=UBIfqbQ5gPI&list=PLfGUiQzB80EDWMQk2ZaRas2mjydUqnMOe) <br>
+[COMO MONTAR UM CONECTOR DE CAMPO 3 NETWORK](https://www.youtube.com/watch?v=QUdHg9QyZoQ&list=PLXUqRlKAaS5kAc4xWdpVsOKsWuWWlR60z) <br>
+[Como é feita a ligação da fibra óptica na caixinha de distribuição](https://www.youtube.com/watch?v=OxofAF6uayg&list=PLXUqRlKAaS5kAc4xWdpVsOKsWuWWlR60z&index=2) <br>
