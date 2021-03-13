@@ -14,3 +14,4 @@
 **Outros**
 
 [INSTALAÇÃO DE FIBRA ÓPTICA NA CASA DO CLIENTE | ANDERSON BEZERRA](https://www.youtube.com/watch?v=HXZY0N85umI) <br>
+[COMO FAZER UMA INSTALAÇÃO DE FIBRA OPTICA FTTH FTTX / AO ESTILO LOUCOS DA TELECOM !!](https://www.youtube.com/watch?v=gcDQhJYEcww) <br>
