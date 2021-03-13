@@ -10,7 +10,7 @@
 8  -[4 Passos para se tornar um Projetista de Redes Ópticas](https://www.youtube.com/watch?v=vgooWkScw8Y) <br>
 9 - [PROJETOS DE FIBRA ÓPTICA | COMO PROJETAR COM CUSTOS OTIMIZADOS](https://www.youtube.com/watch?v=2_0K5xTvsBs) <br>
 10 -[Projetos FTTH no Google Earth na Prática](https://www.youtube.com/watch?v=WVH51q7NkTE) <br>
-[]() <br>
-[]() <br>
 
 **Outros**
+
+[INSTALAÇÃO DE FIBRA ÓPTICA NA CASA DO CLIENTE | ANDERSON BEZERRA](https://www.youtube.com/watch?v=HXZY0N85umI) <br>
