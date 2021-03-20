@@ -8,4 +8,4 @@
 
 [Como calcular a utilização da largura de banda usando o SNMP](https://www.cisco.com/c/pt_br/support/docs/ip/simple-network-management-protocol-snmp/8141-calculate-bandwidth-snmp.html) <br>
 [Fórmula para calcular rede de banda](http://ptcomputador.com/Networking/other-computer-networking/79062.html) <br>
-[]() <br>
+[Calculo de link](http://manual.tmsoft.com.br/?open=redes/calculo_link.htm) <br>
