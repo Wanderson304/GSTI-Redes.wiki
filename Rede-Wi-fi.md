@@ -1,6 +1,8 @@
 
 **Rede-Wi-fi**
 
+**Obs:** Rede Ubiquiti Unifi  altamente gerenciavel. Invista nesse conhecimento. 
+
 1 - [Ubiquiti Unifi Network](https://www.udemy.com/course/cursounifinetwork/) <br>
 2 - [Ubiquiti Enterprise Wireless with LABS](https://www.udemy.com/course/cursounifinetwork/) <br>
 
