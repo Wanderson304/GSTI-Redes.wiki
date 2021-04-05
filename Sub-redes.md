@@ -6,8 +6,8 @@
 [ENDEREÇAMENTO IPV4 E CLASSES](https://www.dltec.com.br/curso/redes/enderecamento-ipv4-e-classes) - OK <br>
 [CÁLCULO DE SUB-REDES NINJA](https://www.dltec.com.br/curso/redes/calculo-de-sub-redes-ninja) - OK <br>
 [LAB. REDES - Segmentação de Redes - Parte 1](https://www.youtube.com/watch?v=sJOnTES8Ll0) - OK<br>
-[LAB. REDES - Segmentação de Redes - Parte 2](https://www.youtube.com/watch?v=53p3eZfF-Vw) - 8:00 <br>
-[Cálculo de redes, rede, host e broadcast](https://www.youtube.com/watch?v=LQsBRtoLbOw) <br>
+[LAB. REDES - Segmentação de Redes - Parte 2](https://www.youtube.com/watch?v=53p3eZfF-Vw) - OK <br>
+[Cálculo de redes, rede, host e broadcast](https://www.youtube.com/watch?v=LQsBRtoLbOw) - OK <br>
 [SubRede - Subnet IP de Classe C - Como calcular Subredes ](https://www.youtube.com/watch?v=By0IkCcolsc) <br>
 
 **Planilhas e ferramentas**
