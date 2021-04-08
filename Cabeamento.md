@@ -14,6 +14,10 @@
 [Cabos de rede influenciam na velocidade da internet? Entenda!](https://www.ispblog.com.br/2016/06/27/cabos-de-rede-influenciam-na-velocidade-da-internet-entenda/)<br>
 [EQUIPAMENTOS E CABOS PARA INTERNET ACIMA DE 100 Mbps](https://www.youtube.com/watch?v=lWgaSSy95ZU) <br>
 
+[Patch Panel 24 portas Cat6 + Bônus](https://www.youtube.com/watch?v=ruIxPmUFDoE) <br>
+[Patch Panel 24 portas cat 6 Data conect montagem . How to mount Patch painel cat 6 and!](https://www.youtube.com/watch?v=wfwVmsTMOkY) <br>
+[Montando um patch panel categoria 6 da Nexans/Essential-6](https://www.youtube.com/watch?v=It0pFjEM09E) <br>
+
 **Normas padrões/Padrões/Velocidade** <br>
 
 [Aula 2 - Cabeamento Estruturado T568A e T568B conectorização](https://www.youtube.com/watch?v=fKgDeNg-dzE&list=PLQgU5GReI5HvXSBXjH0a8hZm6st2joBLW&index=2) <br>
