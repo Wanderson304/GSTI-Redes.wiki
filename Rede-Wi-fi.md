@@ -12,3 +12,8 @@
 [Ekahau Heatmapper](https://itigic.com/pt/best-wifi-heat-maps-software-windows-mobile-apps/) - Mapeamento de rede sem fio <br>
 [Evitar conflito entre Wi-fil](https://igscomputers.co.uk/how-to-choose-the-right-wi-fi-channel-and-avoid-interference/) - Escolher canais <br>
 [WIFI – Configuração, SSID, senha e canais](https://www.youtube.com/watch?v=mjFvKy8whak&list=PLQgU5GReI5Huhr3jL80_9KSbGRIwN1J2s) <br>
+
+[COMO CONFIGURAR UniFi do ZERO? - PRIMEIRA INSTALAÇÃO PASSO A PASSO](https://www.youtube.com/watch?v=vLaHMgLRH2A) <br>
+[Como Instalar e Configurar UniFi - Access Point Ubiquiti - AP Unifi Nano HD Até 200 Clientes](https://www.youtube.com/watch?v=tpGy61b_g_0) <br>
+[UAP-nanoHD vs UAP-AC-PRO: Qual AP UniFi é Melhor?](https://www.youtube.com/watch?v=gZEwGRquS4g) <br>
+[Master Class: 10 ERROS para Evitar em Projetos de Wi-Fi](https://www.youtube.com/watch?v=f1M9jzHnll0) <br>
