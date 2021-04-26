@@ -1,6 +1,7 @@
 **Simulador - EVE-NG**
 
 [Baixar eve-ng](https://www.eve-ng.net/index.php/download/) <br>
+[Emulador de Redes EVE-NG]() <br>
 [Instalando o EVE-NG](https://www.youtube.com/watch?v=17fpe5oqce8) <BR>
 [Aprenda a instalar e usar o EVE-NG para emular roteadores da MikroTik](https://www.youtube.com/watch?v=cj3qsNsBd2A) - PASSO 1 <br>
 [Aprenda a instalar e usar o EVE-NG para emular roteadores da MikroTik - COMANDOS](https://www.redesbrasil.com/aprenda-a-instalar-e-usar-o-eve-ng-para-emular-roteadores-da-mikrotik/) - PASSO 1<br>
@@ -12,4 +13,27 @@
 [Como adicionar IMAGEM CISCO no EVE](https://www.youtube.com/watch?v=h2VHGsvbbQY) <br>
 [EVE-NG: Configurando e adicionando dispositivos Juniper, Huawei, Cisco, HP e Linux!](https://www.youtube.com/watch?v=17fpe5oqce8&t=134s) - PASSO 1<br>
 [EVE-NG Cisco Images](https://www.youtube.com/watch?v=YKYdq3Ww_C0) <br>
+[EVE-NG: Configurando Imagens Cisco IOL e Dynamips](https://www.youtube.com/watch?v=-xEriBGxbIA) <br>
+[EVE-NG - Instalaçao e configuração - Switches L2 e L3, Router (Cisco) e PC Linux](https://www.youtube.com/watch?v=AKQ4f23R4Ik) <br>
+[Como instalar imagens CISCO no EVE](https://www.youtube.com/watch?v=q5LTDhqWlrc) <br>
 [Base de imagens EVE-NG](https://www.eve-ng.net/index.php/documentation/howtos/howto-add-cisco-dynamips-images-cisco-ios/) <br>
+
+[Apresentação do EVE-NG para simular ambientes de rede](https://www.youtube.com/watch?v=riQjMZvF_5Q) <br>
+[SD-WAN in EVE-NG Pro on GCP Setup Playlist](https://www.youtube.com/watch?v=w6EZoLaSmQM&list=PLcqubYTRdYF7FXJEqDR-YQc6HzSEviyIL) <br>
+[Laboratório de redes com EVE-NG + Instalação RouterOS e Linux](https://www.youtube.com/watch?v=hRdEAKRdv5I) <br>
+[PPPoE no Cisco ASR1004 + CGNAT + Servidor de LOG + EVE-NG](https://www.youtube.com/watch?v=Kz5Fq8LvYuM) <br>
+
+[OFICINA DE MPLS - PARTE 1](https://www.youtube.com/watch?v=g3klo44iTn8&list=PLlptdQv7iXEoBPSr_RhYpOQuLEuPuXvrT&index=2) <br>
+[OFICINA DE MPLS - PARTE 2](https://www.youtube.com/watch?v=L992dZ8r3Jw&list=PLlptdQv7iXEoBPSr_RhYpOQuLEuPuXvrT&index=1) <br>
+
+[EVE-NG - Configurando VPN Client \ Acesso Remoto - Roteadores Cisco](https://www.youtube.com/watch?v=uQCj1liaNJ4) <br>
+[Cisco SD-WAN - vManage in EVE-NG](https://www.youtube.com/watch?v=ceHGVXOqm34) <br>
+
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
