@@ -4,6 +4,7 @@
 [Instalando o EVE-NG](https://www.youtube.com/watch?v=17fpe5oqce8) <BR>
 [Aprenda a instalar e usar o EVE-NG para emular roteadores da MikroTik](https://www.youtube.com/watch?v=cj3qsNsBd2A) <br>
 [Aprenda a instalar e usar o EVE-NG para emular roteadores da MikroTik - COMANDOS](https://www.redesbrasil.com/aprenda-a-instalar-e-usar-o-eve-ng-para-emular-roteadores-da-mikrotik/) <br>
+[EVE-NG: Configurando e adicionando dispositivos Juniper, Huawei, Cisco, HP e Linux!](https://www.youtube.com/watch?v=17fpe5oqce8&t=134s) <br>
 
 **Outros**
 
