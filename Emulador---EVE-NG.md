@@ -6,6 +6,9 @@
 [Aprenda a instalar e usar o EVE-NG para emular roteadores da MikroTik](https://www.youtube.com/watch?v=cj3qsNsBd2A) - PASSO 1 <br>
 [Aprenda a instalar e usar o EVE-NG para emular roteadores da MikroTik - COMANDOS](https://www.redesbrasil.com/aprenda-a-instalar-e-usar-o-eve-ng-para-emular-roteadores-da-mikrotik/) - PASSO 1<br>
 
+[Saiba instalar EVE-NG e adicionar imagens para estudos do CCNA & CCNP](https://senasnerd.com/saiba-instalar-eve-ng-e-adicionar-imagens-para-estudos-do-ccna-ccnp/) <br>
+[Aprenda a instalar imagens de Windows Sever no EVE-NG-aula-1](https://summarynetworks.com/info-tlc/aprenda-a-instalar-imagens-de-windows-sever-no-eve-ng-aula-1/) <br>
+[]() <br>
 
 **Outros**
 
