@@ -2,7 +2,7 @@
 **Sites e Blogs**
 
 [Dltec](https://www.dltec.com.br/curso/redes) <br>
-[Escola Superior de Redes](https://esr.rnp.br/cursos) <br>
+[Escola Superior de Redes](https://esr.rnp.br/cursos) - Redes<br>
 [Escola Superior de Redes](https://esr.rnp.br/blog/) - Blog<br>
 [i7telecom](https://www.i7telecom.com.br/) - Treinamos MIKROTIK <br> 
 [Redes Brasil](https://www.redesbrasil.com/) <br>
