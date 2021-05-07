@@ -9,6 +9,7 @@
 
 **Outros**
 
+[Como funciona um cabeamento estruturado para pequenos escritórios](https://www.youtube.com/watch?v=UTeqNzFPdVE) <br>
 [Categoria de cabos](https://pt.wikipedia.org/wiki/Cabo_de_par_tran%C3%A7ado) <br>
 [QUAL CABO DE REDE USAR?](https://www.youtube.com/watch?v=PYL9_ejeeD4) <br>
 [Cabos de rede influenciam na velocidade da internet? Entenda!](https://www.ispblog.com.br/2016/06/27/cabos-de-rede-influenciam-na-velocidade-da-internet-entenda/)<br>
