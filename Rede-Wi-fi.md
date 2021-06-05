@@ -8,6 +8,15 @@
 3 - [Unifi](https://www.youtube.com/watch?v=9CFVwGOLukk&list=PL3Sj98RICiBED6cat7A-f64dIOm1ok5Ov) <br>
 4 - [Ubiquiti](https://cursostelecom.com.br/course/ubiquiti-basico-provedores/) <br>
 
+5 - [Ubiquiti Operacional Provider](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
+6 - [Ubiquiti Total Provider ](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
+7 - [Ubiquiti Broadband Wireless Specialist (UBWS)](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
+8 - [Ubiquiti Broadband Wireless Admin UBWA airMAX](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
+9 - [Ubiquiti Enterprise Wireless Admin UEWA - UniFi Avançado
+](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
+
+
+
 **_Escolas_**
 
 [Entelco](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
