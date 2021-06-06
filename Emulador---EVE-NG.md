@@ -36,7 +36,7 @@
 [Cisco SD-WAN - vManage in EVE-NG](https://www.youtube.com/watch?v=ceHGVXOqm34) <br>
 [Configurar FORTIGATE no EVE-NR ]( https://www.youtube.com/watch?v=v812PZYxn-I) <BR>
 
-[]() <br>
+[Trabalhando com VPCs](https://www.youtube.com/watch?v=_D9DMhAYmE0) <br>
 []() <br>
 []() <br>
 []() <br>
