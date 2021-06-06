@@ -36,3 +36,7 @@
 
 **Projetos de Redes Wifi**
 
+[Tutorial UniFi: Guest Portal Personalizado e Sistema Gratuito de Hotspot e Vouchers](https://www.youtube.com/watch?v=whsYa3GpGUw) <br>
+[Configuração dos APs WiFi UniFi com Check in no Facebook](https://www.youtube.com/watch?v=5hheebRX094) <br>
+[UNIFI – How to setup a Captive Portal Hotspot](https://www.youtube.com/watch?v=zbfGzJh6ZxQ) <br>
+[Tutorial UniFi: Grupos de APs no UniFi Network v6](https://www.youtube.com/watch?v=Aj4mbHEQ3DI) <br>
