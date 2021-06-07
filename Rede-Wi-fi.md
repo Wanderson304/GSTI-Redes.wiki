@@ -23,6 +23,8 @@
 
 **Outros**
 
+[internet via rádio ponto a ponto antena ubiquiti](https://www.youtube.com/watch?v=WWUZY1TGZGo) <br>
+
 [DT Network - Wi-Fi social](https://www.youtube.com/c/DTNetwork/playlists) <br>
 [Ekahau Heatmapper](https://itigic.com/pt/best-wifi-heat-maps-software-windows-mobile-apps/) - Mapeamento de rede sem fio <br>
 [Evitar conflito entre Wi-fil](https://igscomputers.co.uk/how-to-choose-the-right-wi-fi-channel-and-avoid-interference/) - Escolher canais <br>
