@@ -35,6 +35,7 @@
 [Como Instalar e Configurar UniFi - Access Point Ubiquiti - AP Unifi Nano HD Até 200 Clientes](https://www.youtube.com/watch?v=tpGy61b_g_0) <br>
 [UAP-nanoHD vs UAP-AC-PRO: Qual AP UniFi é Melhor?](https://www.youtube.com/watch?v=gZEwGRquS4g) <br>
 [Master Class: 10 ERROS para Evitar em Projetos de Wi-Fi](https://www.youtube.com/watch?v=f1M9jzHnll0) <br>
+[**Como Configurar PTP com Rádios airMAX M5**](https://www.youtube.com/watch?v=s_4lNkr0NBA) <br>
 
 
 **Projetos de Redes Wifi**
