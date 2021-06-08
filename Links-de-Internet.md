@@ -11,6 +11,6 @@ Link Dedicado ou banda larga? Um Link Dedicado, também conhecido como IP dedica
 [Balanceamento de Links: Tudo que você precisa saber!](https://blog.starti.com.br/balanceamento-de-links/) <br>
 [30 ago Redundância automática de links para incrementar a disponibilidade da internet (failover)](https://ostec.blog/seguranca-perimetro/redundancia-automatica-failover) <br>
 [COMO AUMENTAR A VELOCIDADE DA INTERNET AO MÁXIMO - OBTENHA A MÁXIMA VELOCIDADE EM SUA CONEXÃO!](https://www.youtube.com/watch?v=TmsI9CNTzbY) <br>
-[]() <br>
-[]() <br>
+[Como funciona a velocidade de internt](https://www.youtube.com/watch?v=I747vVofdTM&list=PLLdrdqctSj2uiHcIZk1pTIwfCMPAFBd3o&index=6) <br>
+
 
