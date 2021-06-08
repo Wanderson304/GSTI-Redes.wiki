@@ -36,6 +36,7 @@
 [UAP-nanoHD vs UAP-AC-PRO: Qual AP UniFi é Melhor?](https://www.youtube.com/watch?v=gZEwGRquS4g) <br>
 [Master Class: 10 ERROS para Evitar em Projetos de Wi-Fi](https://www.youtube.com/watch?v=f1M9jzHnll0) <br>
 [**Como Configurar PTP com Rádios airMAX M5**](https://www.youtube.com/watch?v=s_4lNkr0NBA) <br>
+[Como Melhorar seu Enlace PTP/PTMP](https://www.youtube.com/watch?v=MLqZVyGYJ84&t=285s) <br>
 
 
 **Projetos de Redes Wifi**
