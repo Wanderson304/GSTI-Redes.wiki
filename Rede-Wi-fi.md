@@ -37,6 +37,7 @@
 [Master Class: 10 ERROS para Evitar em Projetos de Wi-Fi](https://www.youtube.com/watch?v=f1M9jzHnll0) <br>
 [**Como Configurar PTP com Rádios airMAX M5**](https://www.youtube.com/watch?v=s_4lNkr0NBA) <br>
 [Como Melhorar seu Enlace PTP/PTMP](https://www.youtube.com/watch?v=MLqZVyGYJ84&t=285s) <br>
+[Como fechar enlace de radio ubiquiti - TCC de Telecom](https://www.youtube.com/watch?v=xrPNXMB0mgg) <br>
 
 
 **Projetos de Redes Wifi**
