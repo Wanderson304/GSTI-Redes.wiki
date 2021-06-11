@@ -39,6 +39,7 @@
 [Como Melhorar seu Enlace PTP/PTMP](https://www.youtube.com/watch?v=MLqZVyGYJ84&t=285s) <br>
 [Como fechar enlace de radio ubiquiti - TCC de Telecom](https://www.youtube.com/watch?v=xrPNXMB0mgg) <br>
 [Qual a Melhor CPE para Entregar Planos de 50 Mega](https://www.youtube.com/watch?v=Qg2XHBb4bsA) <br>
+[Unboxing CPEs LTU para Planos de 200 Mega](https://www.youtube.com/watch?v=WYUM5w3F3J4) <br>
 
 
 **Projetos de Redes Wifi**
