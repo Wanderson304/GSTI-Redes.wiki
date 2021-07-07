@@ -15,3 +15,5 @@ Teste de porta com paping: <br>
 
 Exe: cd:\caminho onde está o executavel paping\> paping.exe [IP ou dns do servidor MSTP]  -p [porta] <br>
 Exe 2: cd:\caminho onde está o executavel paping\> paping.exe smtp.office365.com  -p 90 <br>
+
+Baixe o paping [AQUI](https://code.google.com/archive/p/paping/downloads) <br> 
