@@ -9,13 +9,14 @@ São documentos técnicos desenvolvidos e mantidos pelo IETF (Internet Enginneri
 
 **RFC importantes**
 
-[FRC 1918 - Rede privada](https://tools.ietf.org/html/rfc1918) <br>
-[FRC 6890 - Endereço de Loopback](https://tools.ietf.org/html/rfc6890) <br>
-[FRC 3927 - Endereço Link0local (APIPA)](https://tools.ietf.org/html/rfc3927) <br>
 [FRC 768 - UDP](https://datatracker.ietf.org/doc/html/rfc768) <br>
 [FRC 791 - IPV4](https://datatracker.ietf.org/doc/html/rfc791) <br>
 [FRC 792 - ICMP](https://datatracker.ietf.org/doc/html/rfc792) <br>
 [FRC 793 - TCP](https://datatracker.ietf.org/doc/html/rfc793) <br>
+
 [FRC 1122 - Atualização da RFC 791, 792 e 793 ](https://datatracker.ietf.org/doc/html/rfc1122) <br>
-[RFC 6890 - Endereços IP de uso especial](https://datatracker.ietf.org/doc/html/rfc6890) <br>
-[RDF 8200 - IPV6](https://datatracker.ietf.org/doc/html/rfc8200) <br>
+[FRC 1918 - Rede privada](https://tools.ietf.org/html/rfc1918) <br>
+
+[FRC 3927 - Endereço Link0local (APIPA)](https://tools.ietf.org/html/rfc3927) <br>
+[FRC 6890 - Endereço de Loopback](https://tools.ietf.org/html/rfc6890) <br>
+[RFC 8200 - IPV6](https://datatracker.ietf.org/doc/html/rfc8200) <br>
