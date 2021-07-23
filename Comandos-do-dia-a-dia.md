@@ -48,6 +48,7 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 
 **Exibir conexões ativas
 - netstat -an
+- netstat -n
 
 **Exibir portas ativas
 - netstat -a
