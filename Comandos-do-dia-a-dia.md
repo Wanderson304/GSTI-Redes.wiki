@@ -46,11 +46,11 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 **Exibir tabela de rotiamento do computador (Dos) <br>
 - route print <br>
 
-**Exibir conexões ativas
+**Exibir conexões ativas/abertas
 - netstat -an
 - netstat -n
 
-**Exibir portas ativas
+**Exibir portas ativas/abertas
 - netstat -a
 
 
