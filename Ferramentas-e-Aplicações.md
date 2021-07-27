@@ -18,3 +18,4 @@ de sites: <br>
 [Validar propagação de site e dominio](https://www.whatsmydns.net/) <br>
 [17 ferramentas que todo profissional de TI deveria conhecer](https://dicasdeinfra.com.br/17-ferramentas-que-todo-profissional-de-ti-deveria-conhecer/) <br>
 [Paping](https://code.google.com/archive/p/paping/) - teste de porta <br>
+[How to use PaPing a useful networking too](https://www.youtube.com/watch?v=ohau75qo8Uw) <br>
