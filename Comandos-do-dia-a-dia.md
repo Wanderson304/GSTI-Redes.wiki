@@ -53,6 +53,13 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 **Exibir portas ativas/abertas
 - netstat -a
 
+**Exibir portas TCP abertas
+- netstat -ano | findstr -i LISTENING 
+
+**Exibir portas UDP abertas
+- netstat -ano | findstr -i *:*
+
+
 
 
 **Exibir tabela ARP <br>
