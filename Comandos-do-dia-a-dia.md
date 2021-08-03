@@ -57,7 +57,7 @@ Comandos importantes no Windows para verificar a configuração da rede:<br>
 - netstat -ano | findstr -i LISTENING 
 
 **Exibir portas UDP abertas
-- netstat -ano | findstr -i * : * 
+- netstat -ano | findstr -i *:* 
 
 
 
