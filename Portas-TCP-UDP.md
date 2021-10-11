@@ -8,6 +8,7 @@
 [Número da Porta / Camada](http://www.professorramos.com/apo/porta.pdf) <br>
 [I413- Como testar portas no CMD prompt de comando](https://portaldocliente.prosoft.com.br/hc/pt-br/articles/360029668331-I413-Como-testar-portas-no-CMD-prompt-de-comando) <br>
 [Listar e matar processo pela porta em uso no Windows pelo cmd](https://receitasdecodigo.com.br/java/listar-e-matar-processo-pela-porta-em-uso-no-windows-pelo-cmd) <br>
+[Telnet como instalar e usar no windows](https://educoutinho.com.br/windows/telnet-como-instalar-e-usar-no-windows/) <br>
 
 **Outros**
 
