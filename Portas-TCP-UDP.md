@@ -7,6 +7,7 @@
 [Lista de Portas para Aplicativos Especiais](https://www.usr-lat.com/support/doc-popup-template.asp?url=/loc-brzl/inc-support/faqs/networking/portlist-brzl.htm) <br>
 [Número da Porta / Camada](http://www.professorramos.com/apo/porta.pdf) <br>
 [I413- Como testar portas no CMD prompt de comando](https://portaldocliente.prosoft.com.br/hc/pt-br/articles/360029668331-I413-Como-testar-portas-no-CMD-prompt-de-comando) <br>
+[Listar e matar processo pela porta em uso no Windows pelo cmd](https://receitasdecodigo.com.br/java/listar-e-matar-processo-pela-porta-em-uso-no-windows-pelo-cmd) <br>
 
 **Outros**
 
