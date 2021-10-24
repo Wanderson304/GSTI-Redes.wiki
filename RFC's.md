@@ -6,6 +6,7 @@ São documentos técnicos desenvolvidos e mantidos pelo IETF (Internet Enginneri
 
 [Lista completa de RFCs](https://www.rfc-editor.org/rfc-index-100a.html) <br>
 [Site que administra RFCs](https://www.ietf.org/standards/rfcs/) <br>
+[Número de cada protocolo](https://www.iana.org/assignments/protocol-numbers/protocol-numbers.xhtml) - **Oficial** <br>
 
 **RFC importantes**
 
