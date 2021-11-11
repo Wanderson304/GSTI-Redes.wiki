@@ -10,6 +10,7 @@
 [Listar e matar processo pela porta em uso no Windows pelo cmd](https://receitasdecodigo.com.br/java/listar-e-matar-processo-pela-porta-em-uso-no-windows-pelo-cmd) <br>
 [Telnet como instalar e usar no windows](https://educoutinho.com.br/windows/telnet-como-instalar-e-usar-no-windows/) <br>
 [Como habilitar ou desabilitar o firewall do Windows 7, 10 via power shell - Stay Lock Security](https://staylocksec.com/2020/07/30/como-habilitar-ou-desabilitar-o-firewall-do-windows-7-10-via-power-shell/) <br>
+[Determine which program uses or blocks a port](https://www.printsupportcenter.com/hc/en-us/articles/115003386949-Determine-which-program-uses-or-blocks-a-port) <br>
 
 **Outros**
 
