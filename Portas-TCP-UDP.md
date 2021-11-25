@@ -16,6 +16,8 @@
 
 [Como testar portas no CMD prompt de comando](https://suporte.wolterskluwer.com.br/hc/pt-br/articles/360029668331-I413-Como-testar-portas-no-CMD-prompt-de-comando) <br>
 
+Exibir portas e App que está usando a porta: netstat -nb
+
 Teste de porta com paping: <br>
 
 Exe: cd:\caminho onde está o executavel paping\> paping.exe [IP ou dns do servidor MSTP]  -p [porta] <br>
