@@ -7,6 +7,7 @@
 [Lista de Portas para Aplicativos Especiais](https://www.usr-lat.com/support/doc-popup-template.asp?url=/loc-brzl/inc-support/faqs/networking/portlist-brzl.htm) <br>
 [Número da Porta / Camada](http://www.professorramos.com/apo/porta.pdf) <br>
 [I413- Como testar portas no CMD prompt de comando](https://portaldocliente.prosoft.com.br/hc/pt-br/articles/360029668331-I413-Como-testar-portas-no-CMD-prompt-de-comando) <br>
+[Como descobrir quais aplicações estão se comunicando por uma porta especifica do Windows](https://taskcenter.mega.com.br/hc/pt-br/articles/231463968-Como-descobrir-quais-aplica%C3%A7%C3%B5es-est%C3%A3o-se-comunicando-por-uma-porta-especifica-do-Windows) <br>
 [Listar e matar processo pela porta em uso no Windows pelo cmd](https://receitasdecodigo.com.br/java/listar-e-matar-processo-pela-porta-em-uso-no-windows-pelo-cmd) <br>
 [Telnet como instalar e usar no windows](https://educoutinho.com.br/windows/telnet-como-instalar-e-usar-no-windows/) <br>
 [Como habilitar ou desabilitar o firewall do Windows 7, 10 via power shell - Stay Lock Security](https://staylocksec.com/2020/07/30/como-habilitar-ou-desabilitar-o-firewall-do-windows-7-10-via-power-shell/) <br>
