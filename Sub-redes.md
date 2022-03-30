@@ -9,7 +9,7 @@
 [LAB. REDES - Segmentação de Redes - Parte 2](https://www.youtube.com/watch?v=53p3eZfF-Vw) - OK <br>
 [Cálculo de redes, rede, host e broadcast](https://www.youtube.com/watch?v=LQsBRtoLbOw) - OK <br>
 [SubRede - Subnet IP de Classe C - Como calcular Subredes ](https://www.youtube.com/watch?v=By0IkCcolsc) - OK - **TOP** <br>
-[Segmentação de Rede](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/18142776?start=270#questions) - ... <br>
+[Segmentação de Rede (Aula 35 a 37)](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/18142776?start=270#questions) - ... <br>
 
 **Planilhas e ferramentas**
 
