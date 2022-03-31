@@ -12,6 +12,7 @@
 [Telnet como instalar e usar no windows](https://educoutinho.com.br/windows/telnet-como-instalar-e-usar-no-windows/) <br>
 [Como habilitar ou desabilitar o firewall do Windows 7, 10 via power shell - Stay Lock Security](https://staylocksec.com/2020/07/30/como-habilitar-ou-desabilitar-o-firewall-do-windows-7-10-via-power-shell/) <br>
 [Determine which program uses or blocks a port](https://www.printsupportcenter.com/hc/en-us/articles/115003386949-Determine-which-program-uses-or-blocks-a-port) <br>
+[Abrir uma porta no Firewall usando a linha de comando](https://techexpert.tips/pt-br/windows-pt-br/windows-abrir-uma-porta-no-firewall-usando-a-linha-de-comando/) <br>
 
 **Outros**
 
