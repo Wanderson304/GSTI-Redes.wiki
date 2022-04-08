@@ -3,6 +3,7 @@
 
 **Obs:** Rede Ubiquiti Unifi  altamente gerenciavel. Invista nesse conhecimento. 
 
+0 - [CURSO GRATUITO DE UNIFI](https://medium.com/ubntbr/curso-gratuito-de-unifi-4d76d8b36703) <br>
 1 - [Ubiquiti Unifi Network](https://www.udemy.com/course/cursounifinetwork/) <br>
 2 - [Ubiquiti Enterprise Wireless with LABS](https://www.udemy.com/course/cursounifinetwork/) <br>
 3 - [Unifi](https://www.youtube.com/watch?v=9CFVwGOLukk&list=PL3Sj98RICiBED6cat7A-f64dIOm1ok5Ov) <br>
