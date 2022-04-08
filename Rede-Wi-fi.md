@@ -46,6 +46,7 @@
 
 **Projetos de Redes Wifi**
 
+[Como Instalar e Configurar UniFi - Access Point Ubiquiti - AP Unifi Nano HD Até 200 Clientes](https://www.youtube.com/watch?v=tpGy61b_g_0) <br>
 [Tutorial UniFi: Guest Portal Personalizado e Sistema Gratuito de Hotspot e Vouchers](https://www.youtube.com/watch?v=whsYa3GpGUw) <br>
 [Configuração dos APs WiFi UniFi com Check in no Facebook](https://www.youtube.com/watch?v=5hheebRX094) <br>
 [UNIFI – How to setup a Captive Portal Hotspot](https://www.youtube.com/watch?v=zbfGzJh6ZxQ) <br>
