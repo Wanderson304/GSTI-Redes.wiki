@@ -7,7 +7,6 @@
 [Ipconfig](http://www.bosontreinamentos.com.br/redes-computadores/utilitario-de-diagnostico-de-rede-ipconfig/) - Utilitário de diagnóstico de rede do Windows <br>
 [Kit de ferramentas site24x7](https://www.site24x7.com/pt/tools.html) - Ferramentas gratuitas de rede e engenharia de confiabilidade
 de sites: <br>
-[Fast](https://fast.com/) - Medir velocidade da internet <br>
 [Black list, DNS e outros](https://www.meuip.com.br/tools-calc-ip) <br>
 [Ferramenta de conexão de Redes e Banco](https://bytutorial.com/web-tools/test-sql-connectivity) <br>
 [verificarede](http://verificarede.com.br/) - **TOP**
@@ -19,3 +18,6 @@ de sites: <br>
 [17 ferramentas que todo profissional de TI deveria conhecer](https://dicasdeinfra.com.br/17-ferramentas-que-todo-profissional-de-ti-deveria-conhecer/) <br>
 [Paping](https://code.google.com/archive/p/paping/) - teste de porta <br>
 [How to use PaPing a useful networking too](https://www.youtube.com/watch?v=ohau75qo8Uw) <br>
+
+[Fast](https://fast.com/) - Medir velocidade da internet <br>
+[Brasil Banda Larga](https://www.brasilbandalarga.com.br/bbl/) <br>
