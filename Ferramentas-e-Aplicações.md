@@ -20,4 +20,5 @@ de sites: <br>
 [How to use PaPing a useful networking too](https://www.youtube.com/watch?v=ohau75qo8Uw) <br>
 
 [Fast](https://fast.com/) - Medir velocidade da internet <br>
-[Brasil Banda Larga](https://www.brasilbandalarga.com.br/bbl/) <br>
+[Brasil Banda Larga](https://www.brasilbandalarga.com.br/bbl/) Medir velocidade da internet <br>
+[Speed Test]https://www.speedtest.net/) Medir velocidade da internet <br>
