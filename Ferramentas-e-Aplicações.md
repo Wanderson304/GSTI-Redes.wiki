@@ -21,4 +21,4 @@ de sites: <br>
 
 [Fast](https://fast.com/) - Medir velocidade da internet <br>
 [Brasil Banda Larga](https://www.brasilbandalarga.com.br/bbl/) Medir velocidade da internet <br>
-[Speed Test]https://www.speedtest.net/) Medir velocidade da internet <br>
+[Speed Test](https://www.speedtest.net/) Medir velocidade da internet <br>
