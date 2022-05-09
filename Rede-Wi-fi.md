@@ -24,6 +24,7 @@
 
 **Outros**
 
+[COMO instalar o UNIFI CONTROLLER no GNU/Linux Ubuntu 18.04.x LTS](https://www.youtube.com/watch?v=rrcwiZSBHkg) <br>
 [internet via rádio ponto a ponto antena ubiquiti](https://www.youtube.com/watch?v=WWUZY1TGZGo) <br>
 [Guia Definitivo do PTP para Todas Velocidades e Distâncias](https://www.youtube.com/watch?v=TvazBAwenf0) <br>
 [Frequência de redes WI-FI](https://www.dltec.com.br/panel/courses/88/1358) <br>
