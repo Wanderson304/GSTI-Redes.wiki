@@ -24,6 +24,7 @@
 
 **Outros**
 
+[**install ubiquiti controller ubuntu 20.04**](https://gist.github.com/davecoutts/5ccb403c3d90fcf9c8c4b1ea7616948d) - [[FUNCIONA]]<br>
 [COMO instalar o UNIFI CONTROLLER no GNU/Linux Ubuntu 18.04.x LTS](https://www.youtube.com/watch?v=rrcwiZSBHkg) <br>
 [**COMO instalar o UNIFI CONTROLLER no GNU/Linux UBUNTU SERVER 20.04.x utilizando o Raspberry Pi 3**](https://www.youtube.com/watch?v=DCToYDsxgyQ) <br>
 [internet via rádio ponto a ponto antena ubiquiti](https://www.youtube.com/watch?v=WWUZY1TGZGo) <br>
