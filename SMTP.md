@@ -1,5 +1,6 @@
 **SMTP**
 
+[RFC821](https://www.rfc-editor.org/rfc/rfc821) <br>
 [Protocolo de e-mail SMTP](https://web.fe.up.pt/~goii2000/M3/proemail.htm) <br>
 
 **Outros**
