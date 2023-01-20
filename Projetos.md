@@ -7,6 +7,12 @@
 [Projeto estruturado de Redes Parte V](https://pt.slideshare.net/bungart/per-parte-5) - **OK** <br>
 [Planejamento e Projeto de Redes de Computadores](https://docente.ifrn.edu.br/diegopereira/disciplinas/2016/planejamento-e-projeto-de-redes-de-computadores) - **Aula 03 - OK**<br>
 
+
+[Projeto rede CISCO AULA 3 - FUNDAMENTOS DE REDE](https://www.youtube.com/watch?v=rivqiu7o574) <br>
+[Projeto rede CISCO - AULA 4 - CONSTRUINDO UMA INFRAESTRUTURA DE REDES NA PRÁTICA](https://www.youtube.com/watch?v=xP0bkpwcTJg) <br>
+[Projeto rede CISCO - AULA 5 - ATUANDO COMO UM ANALISTA DE REDES](https://www.youtube.com/watch?v=-hCW5jQAd94) <br>
+
+
 **Vídeos - Maratonas**
 
 [Projeto de Redes de Computadores - Cisco Packet Tracer](https://www.youtube.com/watch?v=Bz3lYEyaKVI) - **OK** <br>
