@@ -7,7 +7,7 @@
 [Lista de Portas para Aplicativos Especiais](https://www.usr-lat.com/support/doc-popup-template.asp?url=/loc-brzl/inc-support/faqs/networking/portlist-brzl.htm) <br>
 
 [Como descobrir quais aplicações estão se comunicando por uma porta especifica do Windows](https://taskcenter.mega.com.br/hc/pt-br/articles/231463968-Como-descobrir-quais-aplica%C3%A7%C3%B5es-est%C3%A3o-se-comunicando-por-uma-porta-especifica-do-Windows) <br>
-[Como verificar porta de rede aberta no Windows](https://ajuda.locaweb.com.br/wiki/como-verificar-porta-de-rede-aberta-no-windows/) <br>
+[Como verificar porta de rede aberta no Windows](https://ajuda.locaweb.com.br/wiki/como-verificar-porta-de-rede-aberta-no-windows/) - [[TOP]] <br>
 [Número da Porta / Camada](http://www.professorramos.com/apo/porta.pdf) <br>
 [Como verificar qual aplicativo está usando uma porta?](https://solucoesms.com.br/como-verificar-qual-aplicativo-esta-usando-uma-porta/) <br>
 [I413- Como testar portas no CMD prompt de comando](https://portaldocliente.prosoft.com.br/hc/pt-br/articles/360029668331-I413-Como-testar-portas-no-CMD-prompt-de-comando) <br>
@@ -21,13 +21,11 @@
 [Habilitando protocolo ICMP no Windows ](https://andrepenha.com.br/wp/habilitando-protocolo-icmp-no-windows-server-core/) <br>
 
 
-
-
-
-
 **Outros**
 
+[Comando Netstat–Consultando portas](https://danieldonda.com/comando-netstat-consultando-portas/) <br>
 [Como testar portas no CMD prompt de comando](https://suporte.wolterskluwer.com.br/hc/pt-br/articles/360029668331-I413-Como-testar-portas-no-CMD-prompt-de-comando) <br>
+[Listar e matar processo pela porta em uso no Windows pelo cmd](https://receitasdecodigo.com.br/java/listar-e-matar-processo-pela-porta-em-uso-no-windows-pelo-cmd) <br>
 
 Exibir portas e App que está usando a porta: netstat -nb
 
