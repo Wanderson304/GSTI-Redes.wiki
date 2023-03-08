@@ -35,3 +35,7 @@ Exe: cd:\caminho onde está o executavel paping\> paping.exe [IP ou dns do servi
 Exe 2: cd:\caminho onde está o executavel paping\> paping.exe smtp.office365.com  -p 90 <br>
 
 Baixe o paping [AQUI](https://code.google.com/archive/p/paping/downloads) <br> 
+
+Teste de porta com Advanced Port Scanner
+
+Baixo o Advanced Port Scanner [Aqui](https://www.advanced-port-scanner.com/) <br>
