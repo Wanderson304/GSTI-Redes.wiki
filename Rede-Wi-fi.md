@@ -56,3 +56,6 @@
 [UniFi | Cases](https://www.youtube.com/watch?v=yXqRbbyBVfc&list=PLTz4biNiG0NRtum_WSNjFg7mJaGdZEaDr) <br>
 [Tutorial UniFi: Controladoras Físicas na Nuvem Híbrida da Ubiquiti](https://www.youtube.com/watch?v=0K5Mo0H4Igk) <br>
 
+**Sites e Blogs**
+
+[Mactelecom Networks](https://www.youtube.com/@MactelecomNetworks) <br>
