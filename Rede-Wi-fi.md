@@ -5,6 +5,7 @@
 
 0 - [CURSO GRATUITO DE UNIFI](https://medium.com/ubntbr/curso-gratuito-de-unifi-4d76d8b36703) <br>
 1 - [Ubiquiti Unifi Network](https://www.udemy.com/course/cursounifinetwork/) <br>
+1 - [BOOTCAMP UNIFI COM LEONARDO VIEIRA](https://www.youtube.com/watch?v=8hp5GqD5oew&list=PLD53z3_SAbsvVuE1n8RySUIAHia5S5pwF) <br>
 2 - [Ubiquiti Enterprise Wireless with LABS](https://www.udemy.com/course/cursounifinetwork/) <br>
 3 - [Unifi](https://www.youtube.com/watch?v=9CFVwGOLukk&list=PL3Sj98RICiBED6cat7A-f64dIOm1ok5Ov) <br>
 4 - [Ubiquiti](https://cursostelecom.com.br/course/ubiquiti-basico-provedores/) <br>
