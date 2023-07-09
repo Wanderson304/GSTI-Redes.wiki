@@ -10,6 +10,7 @@
 2 - [Ubiquiti Enterprise Wireless with LABS](https://www.udemy.com/course/cursounifinetwork/) <br>
 3 - [Unifi](https://www.youtube.com/watch?v=9CFVwGOLukk&list=PL3Sj98RICiBED6cat7A-f64dIOm1ok5Ov) <br>
 4 - [Ubiquiti](https://cursostelecom.com.br/course/ubiquiti-basico-provedores/) <br>
+4.1 - [Aprenda a Gerenciar sua Rede Ubiquiti - UNMS para Provedores](https://www.udemy.com/course/ubiquiti-unms/) <br>
 
 5 - [Ubiquiti Operacional Provider](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 6 - [Ubiquiti Total Provider ](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
