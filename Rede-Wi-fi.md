@@ -25,12 +25,15 @@
 
 **Outros**
 
+[Conhecendo o Portfólio de Roteadores EdgeMAX: EdgeRouter e EdgePoint](https://www.youtube.com/watch?v=WlMOsmnQY2A&list=PLTz4biNiG0NSUAoA1FD48DHMkE5PSUOQ8) <br>
 [**install ubiquiti controller ubuntu 20.04**](https://gist.github.com/davecoutts/5ccb403c3d90fcf9c8c4b1ea7616948d) - [[FUNCIONA]]<br>
 [COMO instalar o UNIFI CONTROLLER no GNU/Linux Ubuntu 18.04.x LTS](https://www.youtube.com/watch?v=rrcwiZSBHkg) <br>
 [**COMO instalar o UNIFI CONTROLLER no GNU/Linux UBUNTU SERVER 20.04.x utilizando o Raspberry Pi 3**](https://www.youtube.com/watch?v=DCToYDsxgyQ) <br>
 [internet via rádio ponto a ponto antena ubiquiti](https://www.youtube.com/watch?v=WWUZY1TGZGo) <br>
 [Guia Definitivo do PTP para Todas Velocidades e Distâncias](https://www.youtube.com/watch?v=TvazBAwenf0) <br>
 [Frequência de redes WI-FI](https://www.dltec.com.br/panel/courses/88/1358) <br>
+[Tutorial UniFi: ](https://www.youtube.com/watch?v=0K5Mo0H4Igk&list=PLTz4biNiG0NTGZRPOFW_4KXUEZiK7KtRM) <br> 
+[Como ter uma controladora UNIFI na nuvem de GRAÇA](https://www.youtube.com/watch?v=MQvGkxnC7TE) - [[TOP]] <br>
 
 [DT Network - Wi-Fi social](https://www.youtube.com/c/DTNetwork/playlists) <br>
 [Ekahau Heatmapper](https://itigic.com/pt/best-wifi-heat-maps-software-windows-mobile-apps/) - Mapeamento de rede sem fio <br>
@@ -51,6 +54,7 @@
 
 **Projetos de Redes Wifi**
 
+[Como Montar uma Rede Corporativa na Pequena Empresa?](https://www.youtube.com/watch?v=vLkCiHcCJgo) <br>
 [Como Instalar e Configurar UniFi - Access Point Ubiquiti - AP Unifi Nano HD Até 200 Clientes](https://www.youtube.com/watch?v=tpGy61b_g_0) <br>
 [Tutorial UniFi: Guest Portal Personalizado e Sistema Gratuito de Hotspot e Vouchers](https://www.youtube.com/watch?v=whsYa3GpGUw) <br>
 [Configuração dos APs WiFi UniFi com Check in no Facebook](https://www.youtube.com/watch?v=5hheebRX094) <br>
@@ -58,6 +62,16 @@
 [Tutorial UniFi: Grupos de APs no UniFi Network v6](https://www.youtube.com/watch?v=Aj4mbHEQ3DI) <br>
 [UniFi | Cases](https://www.youtube.com/watch?v=yXqRbbyBVfc&list=PLTz4biNiG0NRtum_WSNjFg7mJaGdZEaDr) <br>
 [Tutorial UniFi: Controladoras Físicas na Nuvem Híbrida da Ubiquiti](https://www.youtube.com/watch?v=0K5Mo0H4Igk) <br>
+
+[Case de Sucesso: Hotspot Wi-Fi em Praças Públicas com UniFi](https://www.youtube.com/watch?v=cITGmIvnqlI) <br>
+[Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4) <br>
+[Como Configurar PTP com Rádios airMAX AC](https://www.youtube.com/watch?v=zFeYitn7bjI&list=PLTz4biNiG0NQCzAcRB6F3YOPdQEzgs94t) <br>
+[Instalei uma UniFi na Praça! [#wifi6](https://www.youtube.com/hashtag/wifi6) [#ubiquiti](https://www.youtube.com/hashtag/ubiquiti) / XX Gincana Motocicleta São José da Tapera Alagoas.](https://www.youtube.com/watch?v=_DU3m01sNdQ) <br>
+[Provedor Mostrando na Prática Planos de 30Mb no Rádio AirMAX AC](https://www.youtube.com/watch?v=QEmaNbyg73Y) <br>
+[PROVEDOR DE INTERNET VIA RADIO FAÇA VOCÊ MESMO!](https://www.youtube.com/watch?v=rszREEZ7m9Y&t=106s) - [[Contratar consultoria]] <br>
+[Entregando MUITA banda com rádios airMAX AC](https://www.youtube.com/watch?v=ySlHdZIjOro) <br>
+[WIFI UBIQUITI PARA EVENTOS DE 1 A 10.000 PESSOAS](https://www.youtube.com/watch?v=4ldYIFmiQPQ) <br>
+[Tutorial UniFi: Como Estimar a Cobertura WiFi na Ferramenta de Mapas](https://www.youtube.com/watch?v=XxmSyqrqQE0) <br>
 
 **Sites e Blogs**
 
