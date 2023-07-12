@@ -12,6 +12,12 @@
 [Projeto rede CISCO - AULA 4 - CONSTRUINDO UMA INFRAESTRUTURA DE REDES NA PRÁTICA](https://www.youtube.com/watch?v=xP0bkpwcTJg) <br>
 [Projeto rede CISCO - AULA 5 - ATUANDO COMO UM ANALISTA DE REDES](https://www.youtube.com/watch?v=-hCW5jQAd94) <br>
 
+_Montando Rede de Loja do Zero_
+
+[Montando Rede de Loja do Zero - Parte 1](https://www.youtube.com/watch?v=qSq0HOmUouc) <br> 
+[Montando Rede de Loja do Zero - Parte 2](https://www.youtube.com/watch?v=jeDN_cYJYP8) <br> 
+[Montando Rede de Loja do Zero - Parte 3](https://www.youtube.com/watch?v=U01q42LCXho) <br> 
+[Montando Rede de Loja do Zero | FINA](https://www.youtube.com/watch?v=4k654xeXblo) <br> 
 
 **Vídeos - Maratonas**
 
