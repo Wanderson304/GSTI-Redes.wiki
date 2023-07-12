@@ -71,6 +71,8 @@
 [Provedor Mostrando na Prática Planos de 30Mb no Rádio AirMAX AC](https://www.youtube.com/watch?v=QEmaNbyg73Y) <br>
 [PROVEDOR DE INTERNET VIA RADIO FAÇA VOCÊ MESMO!](https://www.youtube.com/watch?v=rszREEZ7m9Y&t=106s) - [[Contratar consultoria]] <br>
 [Entregando MUITA banda com rádios airMAX AC](https://www.youtube.com/watch?v=ySlHdZIjOro) <br>
+[Ajuste Fino para PTP de Sucesso airMAX AC](https://www.youtube.com/watch?v=SJcGAX9YJIg)<br>
+[Como Configurar PTP com Rádios airMAX M5](https://www.youtube.com/watch?v=s_4lNkr0NBA&t=714s) <br>
 [WIFI UBIQUITI PARA EVENTOS DE 1 A 10.000 PESSOAS](https://www.youtube.com/watch?v=4ldYIFmiQPQ) <br>
 [Tutorial UniFi: Como Estimar a Cobertura WiFi na Ferramenta de Mapas](https://www.youtube.com/watch?v=XxmSyqrqQE0) <br>
 
