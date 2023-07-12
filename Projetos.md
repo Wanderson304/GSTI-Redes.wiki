@@ -23,6 +23,14 @@ _Montando Rede Barata_
 
 [Rede Barata](https://www.youtube.com/watch?v=mTw4GtSBERU&list=PLQDrR5NPTWWyhf5YWmTsG3jGUa3pCU8U_) <br>
 
+_Montando Rede de galpão_
+
+[REDE NOVA DO ZERO Galpão](https://www.youtube.com/playlist?list=PLQDrR5NPTWWz995U_IKg6bczle339-Etx)] <br>
+
+_Montando Rede Consultório Odontológico_
+
+[Montando Rede Consultório Odontológico](https://www.youtube.com/watch?v=Tj4wY9b8xHM&list=PLQDrR5NPTWWwSI-4qDgJMSItZk8lfSidR) <br>
+
 **Vídeos - Maratonas**
 
 [Projeto de Redes de Computadores - Cisco Packet Tracer](https://www.youtube.com/watch?v=Bz3lYEyaKVI) - **OK** <br>
