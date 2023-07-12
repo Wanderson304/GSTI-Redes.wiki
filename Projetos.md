@@ -19,6 +19,10 @@ _Montando Rede de Loja do Zero_
 [Montando Rede de Loja do Zero - Parte 3](https://www.youtube.com/watch?v=U01q42LCXho) <br> 
 [Montando Rede de Loja do Zero | FINA](https://www.youtube.com/watch?v=4k654xeXblo) <br> 
 
+_Montando Rede Barata_
+
+[Rede Barata](https://www.youtube.com/watch?v=mTw4GtSBERU&list=PLQDrR5NPTWWyhf5YWmTsG3jGUa3pCU8U_) <br>
+
 **Vídeos - Maratonas**
 
 [Projeto de Redes de Computadores - Cisco Packet Tracer](https://www.youtube.com/watch?v=Bz3lYEyaKVI) - **OK** <br>
