@@ -20,3 +20,6 @@
 [COMO MONTAR UM CONECTOR DE CAMPO 3 NETWORK](https://www.youtube.com/watch?v=QUdHg9QyZoQ&list=PLXUqRlKAaS5kAc4xWdpVsOKsWuWWlR60z) <br>
 [Como é feita a ligação da fibra óptica na caixinha de distribuição](https://www.youtube.com/watch?v=OxofAF6uayg&list=PLXUqRlKAaS5kAc4xWdpVsOKsWuWWlR60z&index=2) <br>
 [Projetos FTTH Ramal de Atendimento | THIAGO BUENAÑO](https://www.youtube.com/watch?v=8sd9JfJlXn0) <br>
+
+[COMO MONTAR UMA CEO PASSO A PASSO. VAMOS A PRÁTICA ! Parte 1](https://www.youtube.com/watch?v=oByjPzhenos&t=65s) <br>
+[COMO MONTAR UMA CEO PASSO A PASSO. VAMOS A PRÁTICA! Parte 2](https://www.youtube.com/watch?v=-Y-XYmE8A0E&t=20s) <br>
