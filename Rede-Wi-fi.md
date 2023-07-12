@@ -16,8 +16,7 @@
 6 - [Ubiquiti Total Provider ](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 7 - [Ubiquiti Broadband Wireless Specialist (UBWS)](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 8 - [Ubiquiti Broadband Wireless Admin UBWA airMAX](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
-9 - [Ubiquiti Enterprise Wireless Admin UEWA - UniFi Avançado
-](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
+9 - [Ubiquiti Enterprise Wireless Admin UEWA - UniFi Avançado](https://www.entelco.com.br/cursos-oficiais-ubiquiti) <br>
 
 **_Escolas_**
 
@@ -66,7 +65,9 @@
 [Case de Sucesso: Hotspot Wi-Fi em Praças Públicas com UniFi](https://www.youtube.com/watch?v=cITGmIvnqlI) <br>
 [Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4) <br>
 [Como Configurar PTP com Rádios airMAX AC](https://www.youtube.com/watch?v=zFeYitn7bjI&list=PLTz4biNiG0NQCzAcRB6F3YOPdQEzgs94t) <br>
-[Instalei uma UniFi na Praça! [#wifi6](https://www.youtube.com/hashtag/wifi6) [#ubiquiti](https://www.youtube.com/hashtag/ubiquiti) / XX Gincana Motocicleta São José da Tapera Alagoas.](https://www.youtube.com/watch?v=_DU3m01sNdQ) <br>
+[Instalei uma UniFi na Praça! #wifi6](https://www.youtube.com/hashtag/wifi6)  <br>
+[#ubiquiti](https://www.youtube.com/hashtag/ubiquiti)  <br>
+[XX Gincana Motocicleta São José da Tapera Alagoas.](https://www.youtube.com/watch?v=_DU3m01sNdQ) <br>
 [Provedor Mostrando na Prática Planos de 30Mb no Rádio AirMAX AC](https://www.youtube.com/watch?v=QEmaNbyg73Y) <br>
 [PROVEDOR DE INTERNET VIA RADIO FAÇA VOCÊ MESMO!](https://www.youtube.com/watch?v=rszREEZ7m9Y&t=106s) - [[Contratar consultoria]] <br>
 [Entregando MUITA banda com rádios airMAX AC](https://www.youtube.com/watch?v=ySlHdZIjOro) <br>
