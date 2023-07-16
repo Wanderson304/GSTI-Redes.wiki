@@ -31,6 +31,10 @@ _Montando Rede Consultório Odontológico_
 
 [Montando Rede Consultório Odontológico](https://www.youtube.com/watch?v=Tj4wY9b8xHM&list=PLQDrR5NPTWWwSI-4qDgJMSItZk8lfSidR) <br>
 
+_Ambiente Comercial_
+
+[Cabeamento Estruturado em Ambiente Comercial](https://www.youtube.com/watch?v=XyTYKGDJyAM) <br>
+
 **Vídeos - Maratonas**
 
 [Projeto de Redes de Computadores - Cisco Packet Tracer](https://www.youtube.com/watch?v=Bz3lYEyaKVI) - **OK** <br>
