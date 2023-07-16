@@ -78,6 +78,8 @@
 [WIFI UBIQUITI PARA EVENTOS DE 1 A 10.000 PESSOAS](https://www.youtube.com/watch?v=4ldYIFmiQPQ) <br>
 [Tutorial UniFi: Como Estimar a Cobertura WiFi na Ferramenta de Mapas](https://www.youtube.com/watch?v=XxmSyqrqQE0) <br>
 
+[Projeto WiFi | UniFi + MikroTik](https://www.youtube.com/watch?v=f9THohalRB0&list=PLxU94wRRr-7xkvOapzNhJTgA-EqZvle3d) - [[TOP]]<br>
+
 **Sites e Blogs**
 
 [Ubiquiti Oficial](https://www.youtube.com/@UbiquitiInc) <br>
