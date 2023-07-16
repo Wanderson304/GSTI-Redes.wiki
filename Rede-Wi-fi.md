@@ -62,6 +62,7 @@
 [UniFi | Cases](https://www.youtube.com/watch?v=yXqRbbyBVfc&list=PLTz4biNiG0NRtum_WSNjFg7mJaGdZEaDr) <br>
 [Tutorial UniFi: Controladoras Físicas na Nuvem Híbrida da Ubiquiti](https://www.youtube.com/watch?v=0K5Mo0H4Igk) <br>
 
+[Case de Sucesso: Rede 100% UniFi em Instituto Universitário](https://www.youtube.com/watch?v=qR8-wO3swMM) <br>
 [Case de Sucesso: Hotspot Wi-Fi em Praças Públicas com UniFi](https://www.youtube.com/watch?v=cITGmIvnqlI) <br>
 [Como Montar um Provedor via Rádio 100% Ubiquiti](https://www.youtube.com/watch?v=ienKmEZ7um4) <br>
 [Como Configurar PTP com Rádios airMAX AC](https://www.youtube.com/watch?v=zFeYitn7bjI&list=PLTz4biNiG0NQCzAcRB6F3YOPdQEzgs94t) <br>
