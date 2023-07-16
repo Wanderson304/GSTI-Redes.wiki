@@ -6,6 +6,7 @@
 0 - [CURSO GRATUITO DE UNIFI](https://medium.com/ubntbr/curso-gratuito-de-unifi-4d76d8b36703) <br>
 1 - [Ubiquiti Unifi Network](https://www.udemy.com/course/cursounifinetwork/) <br>
 1 - [Tutorial Ubiquiti UniFi Controladoras Físicas na Nuvem Híbrid](https://www.youtube.com/watch?v=YTUAID_3aUM&list=PLITxF8fveIicLXYF0WjFgWee2i8efCLtW) <br>
+1 - [Master Class: Fundamentos de RF que Você Deve Saber para ter Sucesso em Wi-Fi](https://www.youtube.com/watch?v=HeYete0YMok&t=12s) <br>
 1 - [BOOTCAMP UNIFI COM LEONARDO VIEIRA](https://www.youtube.com/watch?v=8hp5GqD5oew&list=PLD53z3_SAbsvVuE1n8RySUIAHia5S5pwF) <br>
 2 - [Ubiquiti Enterprise Wireless with LABS](https://www.udemy.com/course/cursounifinetwork/) <br>
 3 - [Unifi](https://www.youtube.com/watch?v=9CFVwGOLukk&list=PL3Sj98RICiBED6cat7A-f64dIOm1ok5Ov) <br>
@@ -61,6 +62,7 @@
 [Tutorial UniFi: Grupos de APs no UniFi Network v6](https://www.youtube.com/watch?v=Aj4mbHEQ3DI) <br>
 [UniFi | Cases](https://www.youtube.com/watch?v=yXqRbbyBVfc&list=PLTz4biNiG0NRtum_WSNjFg7mJaGdZEaDr) <br>
 [Tutorial UniFi: Controladoras Físicas na Nuvem Híbrida da Ubiquiti](https://www.youtube.com/watch?v=0K5Mo0H4Igk) <br>
+[Tutoriais UniFi](https://www.youtube.com/watch?v=0K5Mo0H4Igk&list=PLTz4biNiG0NTGZRPOFW_4KXUEZiK7KtRM) <br>
 
 [Case de Sucesso: Rede 100% UniFi em Instituto Universitário](https://www.youtube.com/watch?v=qR8-wO3swMM) <br>
 [Case de Sucesso: Hotspot Wi-Fi em Praças Públicas com UniFi](https://www.youtube.com/watch?v=cITGmIvnqlI) <br>
