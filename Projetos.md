@@ -34,6 +34,7 @@ _Montando Rede Consultório Odontológico_
 _Ambiente Comercial_
 
 [Cabeamento Estruturado em Ambiente Comercial](https://www.youtube.com/watch?v=XyTYKGDJyAM) <br>
+[Cabeamento Estruturado em Ambiente Comercial - PARTE 2](https://www.youtube.com/watch?v=NVuhTzbX5es) <br>
 
 **Vídeos - Maratonas**
 
@@ -46,4 +47,7 @@ _Ambiente Comercial_
 [Projetos de redes de computadores: Do planejamento à implantação](https://www.amazon.com.br/Projetos-redes-computadores-planejamento-implanta%C3%A7%C3%A3o/dp/8583939098/ref=pd_sbs_1?pd_rd_w=fM0ox&pf_rd_p=f2ff7d31-774f-476b-ad0b-255506b1ebcf&pf_rd_r=ZKP4M7CJSYPJP8X48BS6&pd_rd_r=890a8ca0-dbaf-4e72-9f5b-b812495da310&pd_rd_wg=t3lfI&pd_rd_i=8583939098&psc=1) <br>
 [Projetos e implementação de redes: Fundamentos, Soluções, Arquiteturas e Planejamento ](https://www.amazon.com.br/Projetos-Implementa%C3%A7%C3%A3o-Redes-Lindeberg-Barros/dp/8536501669/ref=pd_lpo_14_img_2/142-5341569-3395761?_encoding=UTF8&pd_rd_i=8536501669&pd_rd_r=09f497c7-5e53-451c-ac53-73eaf60f524f&pd_rd_w=eSZUa&pd_rd_wg=5GRs2&pf_rd_p=6102dabe-0e19-4db6-8e11-875a53ad30be&pf_rd_r=R0BR473PH4NZ7AGEWZJ9&psc=1&refRID=R0BR473PH4NZ7AGEWZJ9) <br>
 
+**Outros**
 
+[Projeto Rack Estruturado e revitalização usando patch cords curtos (short patch cords), visual clean](https://www.youtube.com/watch?v=wOVgtRxmdwk) <br>
+[PROJETO DE CABEAMENTO ESTRUTURADO PARA EDIFÍCIOS COMERCIAIS](https://www.youtube.com/watch?v=pL5kj4FX7lA) <br> 
