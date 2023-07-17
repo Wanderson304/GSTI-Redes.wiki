@@ -50,7 +50,7 @@
 [Qual a Melhor CPE para Entregar Planos de 50 Mega](https://www.youtube.com/watch?v=Qg2XHBb4bsA) <br>
 [Unboxing CPEs LTU para Planos de 200 Mega](https://www.youtube.com/watch?v=WYUM5w3F3J4) <br>
 [Guia Completo Antenas Setoriais Ubiquiti](https://www.youtube.com/watch?v=JdZ_sjHx9cs) <br>
-
+[Como Configurar PTP com Rádios airMAX AC](https://www.youtube.com/watch?v=zFeYitn7bjI&list=PLTz4biNiG0NQCzAcRB6F3YOPdQEzgs94t) - [[TOP]] <br>
 
 **Projetos de Redes Wifi**
 
@@ -82,6 +82,24 @@
 [Tutorial UniFi: Como Estimar a Cobertura WiFi na Ferramenta de Mapas](https://www.youtube.com/watch?v=XxmSyqrqQE0) <br>
 
 [Projeto WiFi | UniFi + MikroTik](https://www.youtube.com/watch?v=f9THohalRB0&list=PLxU94wRRr-7xkvOapzNhJTgA-EqZvle3d) - [[TOP]]<br>
+
+**Modelos de Equipamentos**
+
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
+**Design Center Novo Projeto**
+
+[Conhecendo o Design Center](https://www.youtube.com/watch?v=BXvIleDa2DE) <br>
+[Como Montar Projetos Ubiquiti UniFi - Design Center Novo Projeto](https://www.youtube.com/watch?v=KCWEajFlCN4) <br>
+[Como Montar Projetos Ubiquiti UniFi Parte 2 - Design Center Infraestrutura Cabeada](https://www.youtube.com/watch?v=VeuVR30W334) <br>
+[Como Fazer Projeto Completo UniFi - PLATAFORMA GRATUITA - UniFi Design Center](https://www.youtube.com/watch?v=pjRhL1oQaYw) <br>
+[]() <br>
+[]() <br>
 
 **Sites e Blogs**
 
