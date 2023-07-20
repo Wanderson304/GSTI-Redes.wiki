@@ -21,6 +21,7 @@
 [Configurando Acesso remoto com OPENVPN em WINDOWS](https://www.hfbr.com.br/2020/03/24/vpn/) <br>
 [PFsense + OpenVPN (site to site)](https://jamsux.wordpress.com/2009/09/15/pfsense-openvpn-site-to-site/) <br>
 
+[LogMeIn Hamachi ](https://www.vpn.net/) - Acesso remoto a servidores<br>
 
 **Artigos**
 
