@@ -35,3 +35,4 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [COMO MONTAR UMA CEO PASSO A PASSO. VAMOS A PRÁTICA! Parte 2](https://www.youtube.com/watch?v=-Y-XYmE8A0E&t=20s) <br>
 
 [Organizando CTO](https://www.youtube.com/watch?v=A5SBA3xhgXw&list=PLM3Ul-5dVG4XjlcCSF7uHfs0wA6y3SMfF) <br>
+[Colocando CTO de Derivação](https://www.youtube.com/playlist?list=PLM3Ul-5dVG4WLYvvAS6YOxEPmg-P1eYmp) <br>
