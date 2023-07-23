@@ -3,6 +3,9 @@
 
 **Obs:** Rede Ubiquiti Unifi  altamente gerenciavel. Invista nesse conhecimento. 
 
+Associado a [Rede Wi-fi Ubiquiti](https://github.com/Wanderson304/Rede-Wifi-Ubiquiti/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
+Associado a [Rede Wi-fi Microtik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
+
 0 - [CURSO GRATUITO DE UNIFI](https://medium.com/ubntbr/curso-gratuito-de-unifi-4d76d8b36703) <br>
 1 - [Ubiquiti Unifi Network](https://www.udemy.com/course/cursounifinetwork/) <br>
 1 - [Tutorial Ubiquiti UniFi Controladoras Físicas na Nuvem Híbrid](https://www.youtube.com/watch?v=YTUAID_3aUM&list=PLITxF8fveIicLXYF0WjFgWee2i8efCLtW) <br>
