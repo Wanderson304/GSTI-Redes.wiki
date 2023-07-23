@@ -30,5 +30,8 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Como é feita a ligação da fibra óptica na caixinha de distribuição](https://www.youtube.com/watch?v=OxofAF6uayg&list=PLXUqRlKAaS5kAc4xWdpVsOKsWuWWlR60z&index=2) <br>
 [Projetos FTTH Ramal de Atendimento | THIAGO BUENAÑO](https://www.youtube.com/watch?v=8sd9JfJlXn0) <br>
 
+[COMO MONTAR UMA CTO (CAIXA DE ATENDIMENTO ÓPTICO) PASSO A PASSO!](https://www.youtube.com/watch?v=vM6ky_p6tOU) <br>
 [COMO MONTAR UMA CEO PASSO A PASSO. VAMOS A PRÁTICA ! Parte 1](https://www.youtube.com/watch?v=oByjPzhenos&t=65s) <br>
 [COMO MONTAR UMA CEO PASSO A PASSO. VAMOS A PRÁTICA! Parte 2](https://www.youtube.com/watch?v=-Y-XYmE8A0E&t=20s) <br>
+
+[Organizando CTO](https://www.youtube.com/watch?v=A5SBA3xhgXw&list=PLM3Ul-5dVG4XjlcCSF7uHfs0wA6y3SMfF) <br>
