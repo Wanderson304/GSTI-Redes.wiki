@@ -7,6 +7,7 @@ Associado a [Rede-Wi-fi](https://github.com/Wanderson304/GSTI-Redes/wiki/Rede-Wi
 Associado a [Redes-FTTH - Provedor](https://github.com/Wanderson304/GSTI-Redes/wiki/Redes-FTTH) <br>
 Associado a [Rede Wi-fi Ubiquiti](https://github.com/Wanderson304/Rede-Wifi-Ubiquiti/wiki/01-%E2%80%90-Forma%C3%A7%C3%A3o) <br>
 Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
+Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
 1 - [Curso de Fibra Óptica](https://www.youtube.com/watch?v=zi5G-Tlpia4&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ) <br>
 2 - [MEU 1º PROJETO DE FIBRA - 5 Dicas essenciais que todo Projetista de Redes Ópticas Deveria Saber!](https://www.youtube.com/watch?v=hAVY8iTIcPo) <br>
