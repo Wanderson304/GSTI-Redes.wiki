@@ -7,7 +7,7 @@
 [Projeto estruturado de Redes Parte V](https://pt.slideshare.net/bungart/per-parte-5) - **OK** <br>
 [Planejamento e Projeto de Redes de Computadores](https://docente.ifrn.edu.br/diegopereira/disciplinas/2016/planejamento-e-projeto-de-redes-de-computadores) - **Aula 03 - OK**<br>
 
-
+[Rede UTP - Como montar uma Rede de Internet do Zero - Cabeamento UTP #1](https://www.youtube.com/watch?v=e47lCWvxmZg&t=120s) <br>
 [Projeto rede CISCO AULA 3 - FUNDAMENTOS DE REDE](https://www.youtube.com/watch?v=rivqiu7o574) <br>
 [Projeto rede CISCO - AULA 4 - CONSTRUINDO UMA INFRAESTRUTURA DE REDES NA PRÁTICA](https://www.youtube.com/watch?v=xP0bkpwcTJg) <br>
 [Projeto rede CISCO - AULA 5 - ATUANDO COMO UM ANALISTA DE REDES](https://www.youtube.com/watch?v=-hCW5jQAd94) <br>
@@ -19,19 +19,9 @@ _Montando Rede de Loja do Zero_
 [Montando Rede de Loja do Zero - Parte 3](https://www.youtube.com/watch?v=U01q42LCXho) <br> 
 [Montando Rede de Loja do Zero | FINA](https://www.youtube.com/watch?v=4k654xeXblo) <br> 
 
-_Montando Rede Barata_
-
 [Rede Barata](https://www.youtube.com/watch?v=mTw4GtSBERU&list=PLQDrR5NPTWWyhf5YWmTsG3jGUa3pCU8U_) <br>
-
-_Montando Rede de galpão_
-
 [REDE NOVA DO ZERO Galpão](https://www.youtube.com/playlist?list=PLQDrR5NPTWWz995U_IKg6bczle339-Etx)] <br>
-
-_Montando Rede Consultório Odontológico_
-
 [Montando Rede Consultório Odontológico](https://www.youtube.com/watch?v=Tj4wY9b8xHM&list=PLQDrR5NPTWWwSI-4qDgJMSItZk8lfSidR) <br>
-
-_Ambiente Comercial_
 
 [Cabeamento Estruturado em Ambiente Comercial](https://www.youtube.com/watch?v=XyTYKGDJyAM) <br>
 [Cabeamento Estruturado em Ambiente Comercial - PARTE 2](https://www.youtube.com/watch?v=NVuhTzbX5es) <br>
