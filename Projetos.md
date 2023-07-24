@@ -20,7 +20,7 @@ _Montando Rede de Loja do Zero_
 [Montando Rede de Loja do Zero | FINA](https://www.youtube.com/watch?v=4k654xeXblo) <br> 
 
 [Rede Barata](https://www.youtube.com/watch?v=mTw4GtSBERU&list=PLQDrR5NPTWWyhf5YWmTsG3jGUa3pCU8U_) <br>
-[REDE NOVA DO ZERO Galpão](https://www.youtube.com/playlist?list=PLQDrR5NPTWWz995U_IKg6bczle339-Etx)] <br>
+[REDE NOVA DO ZERO Galpão](https://www.youtube.com/playlist?list=PLQDrR5NPTWWz995U_IKg6bczle339-Etx) <br>
 [Montando Rede Consultório Odontológico](https://www.youtube.com/watch?v=Tj4wY9b8xHM&list=PLQDrR5NPTWWwSI-4qDgJMSItZk8lfSidR) <br>
 
 [Cabeamento Estruturado em Ambiente Comercial](https://www.youtube.com/watch?v=XyTYKGDJyAM) <br>
