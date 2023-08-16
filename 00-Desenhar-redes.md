@@ -12,3 +12,12 @@
 [Curso Netbox](https://www.youtube.com/watch?v=3mtTlgs6E7Y&list=PLsehZnTbO8PolFLQWFah0eJ3Dfl-3zxta) <br>
 [Curso Pugins Netbox](https://www.youtube.com/watch?v=vK4XZU0SW7Q&list=PLsehZnTbO8PrdRoJPXPIL1lxoqPoZ-_yX) <br>
 [Projeto Cabeamento estruturado com Netbox](https://www.youtube.com/watch?v=6JGuX9w17P4) <br>
+
+**Sketchup**
+
+[Ailton Brito](https://www.youtube.com/@AiltonBritoAutocriativo/search?query=Curso%20de%20SketchUp%202022) - Canal Youtube
+
+[Curso de SketchUp II](https://www.youtube.com/watch?v=jeQqJdzOTPU&list=PL2W97UGd_bSfrYhz5hU0KoqjFK4W6fpqW) <br>
+[Como dar os primeiros passos no SketchUp (Para Iniciantes)](https://www.youtube.com/watch?v=nCpWXWxuvck) <br>
+[Curso Sketchup I](https://www.youtube.com/watch?v=0N_CwwNlNgI&list=PLVeLBYKx7L2mBSbiuKZhaU3m_RM3fnVOP&index=2) <br>
+
