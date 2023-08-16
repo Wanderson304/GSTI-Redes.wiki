@@ -17,7 +17,10 @@
 
 [Ailton Brito](https://www.youtube.com/@AiltonBritoAutocriativo/search?query=Curso%20de%20SketchUp%202022) - Canal Youtube
 
-[Curso de SketchUp II](https://www.youtube.com/watch?v=jeQqJdzOTPU&list=PL2W97UGd_bSfrYhz5hU0KoqjFK4W6fpqW) <br>
+[Curso de SketchUp I](https://www.youtube.com/watch?v=jeQqJdzOTPU&list=PL2W97UGd_bSfrYhz5hU0KoqjFK4W6fpqW) <br>
+[Curso Sketchup II](https://www.youtube.com/watch?v=0N_CwwNlNgI&list=PLVeLBYKx7L2mBSbiuKZhaU3m_RM3fnVOP&index=2) <br>
 [Como dar os primeiros passos no SketchUp (Para Iniciantes)](https://www.youtube.com/watch?v=nCpWXWxuvck) <br>
-[Curso Sketchup I](https://www.youtube.com/watch?v=0N_CwwNlNgI&list=PLVeLBYKx7L2mBSbiuKZhaU3m_RM3fnVOP&index=2) <br>
+
+
+
 
