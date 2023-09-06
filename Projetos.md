@@ -26,6 +26,9 @@ _Montando Rede de Loja do Zero_
 [Cabeamento Estruturado em Ambiente Comercial](https://www.youtube.com/watch?v=XyTYKGDJyAM) <br>
 [Cabeamento Estruturado em Ambiente Comercial - PARTE 2](https://www.youtube.com/watch?v=NVuhTzbX5es) <br>
 
+[AULA 1 - BASE PREPARATÓRIA PARA O PROJETO](https://www.youtube.com/watch?v=46IPeQMCFWY)<br>
+[AULA 2 - CONSTRUINDO UM PROJETO DE REDE DO ZERO](https://www.youtube.com/watch?v=wNhvIsJkHMw)<br>
+
 **Vídeos - Maratonas**
 
 [Projeto de Redes de Computadores - Cisco Packet Tracer](https://www.youtube.com/watch?v=Bz3lYEyaKVI) - **OK** <br>
