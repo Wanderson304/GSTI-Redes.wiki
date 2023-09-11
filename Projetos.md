@@ -44,3 +44,4 @@ _Montando Rede de Loja do Zero_
 
 [Projeto Rack Estruturado e revitalização usando patch cords curtos (short patch cords), visual clean](https://www.youtube.com/watch?v=wOVgtRxmdwk) <br>
 [PROJETO DE CABEAMENTO ESTRUTURADO PARA EDIFÍCIOS COMERCIAIS](https://www.youtube.com/watch?v=pL5kj4FX7lA) <br> 
+[PROJETO WIRELESS NA PRÁTICA](https://forumtelecombr.com.br/projeto-wireless-na-pratica/?utm_campaign=forumtelecom&utm_source=%5BTD-PAGO%5D-facebookads-Facebook_Desktop_Feed&utm_medium=%5BFORUM-WIRELESS%5D%5BVENDAS%5D%5BNOVAERA%5D%5BAGOSTO%2F23%5D%5BC%5D%5BCBO%5D+LaL+1%25+%7C+Compradores+do+Analista&utm_content=%5BAUTO%5D+LaL+1%25+%7C+Compradores+do+Analista&utm_term=AD03+-+WIFI+-+01+-+2023&campaign_id=23857974713790438&adset_id=23857974713780438&ad_id=23857974713810438&fbclid=IwAR0picfdtsV0wUPzILCOcOoWyOHCoQWM19HGNfAlxfsi6SNDvHEbSCTVy3M) <br>
