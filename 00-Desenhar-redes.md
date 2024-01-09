@@ -4,6 +4,7 @@
 [Microsoft Visio On-line](???) <br>
 [leanix](https://www.leanix.net/en/solutions/user-role/enterprise-architects) <br>
 [Netbox](https://docs.netbox.dev/en/stable/) - Desenho e Documentação <br>
+[ibwave](https://l3software.com.br/ibwave/?gad_source=1&gclid=EAIaIQobChMI1dD-reXQgwMV-VVIAB1QdwhWEAAYAiAAEgJo4vD_BwE) <br>
 
 **Netbox**
 
