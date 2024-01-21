@@ -12,6 +12,8 @@
 5.0 - [How to Setup VPN in AWS? | Configure Open VPN in AWS | AWS VPN Demo | AWS tutorials for beginners](https://www.youtube.com/watch?v=9Lk-ceYpSfU) <br>
 5- [Curso prático de VPN com WireGuard® + 3 topologias](https://www.udemy.com/course/wireguard/) <br>
 
+Associado a [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall) <br>
+
 **Outros**
 
 [Setup a FREE VPN server in the cloud (AWS)](https://www.youtube.com/watch?v=m-i2JBtG4FE) <br>
