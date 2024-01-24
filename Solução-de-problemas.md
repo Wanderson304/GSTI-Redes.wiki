@@ -4,6 +4,7 @@
 [Analisar o relatório de rede sem fio](https://support.microsoft.com/pt-br/help/4000462/windows-10-analyzing-wireless-network-report) <br> 
 [Problema com IP/DHCP terminal não capitura IP dinamico](https://www.youtube.com/watch?v=4vOkx8-ArHg) <br>
 [Comando de Troubleshooting de Redes Windows Server/Windows ](https://www.udemy.com/course/rede-com-windows-server-2016-70-741-prep/learn/lecture/11380224#announcements) <br>
+[Troubleshooting e Comandos de Rede](https://www.youtube.com/playlist?list=PLLXMG3RVAx2vhemHb89186ayo7_tnqCcW)<br>
 
 **Outros**
 
