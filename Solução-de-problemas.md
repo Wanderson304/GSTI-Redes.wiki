@@ -6,6 +6,8 @@
 [Comando de Troubleshooting de Redes Windows Server/Windows ](https://www.udemy.com/course/rede-com-windows-server-2016-70-741-prep/learn/lecture/11380224#announcements) <br>
 [Troubleshooting e Comandos de Rede](https://www.youtube.com/playlist?list=PLLXMG3RVAx2vhemHb89186ayo7_tnqCcW)<br>
 
+Associado a [CMD-Prompt-de-Comando](https://github.com/Wanderson304/CMD-Prompt-de-Comando/wiki/Outros) <br>
+
 **Outros**
 
 [Comandos de rede cmd - ping, tracert, pathping e arp](https://www.youtube.com/watch?v=6vFtsXJ1eTI) - OK<br>
