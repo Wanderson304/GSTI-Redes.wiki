@@ -33,6 +33,17 @@ Com esse passo a passo você consegue identificar onde está a maior parte dos p
 [Como usar o Iperf para testes em redes](https://www.youtube.com/watch?v=-rZmfBtTqA8) <br>
 [Telnet como instalar e usar no windows](https://educoutinho.com.br/windows/telnet-como-instalar-e-usar-no-windows/) <br>
 
+**Comandos** 
 
+**Trecert**
 
+Exemplo: Trecert [ IP ]
+
+Usado para mostrar a rota do ping e atéonde o trafego ta chegando.
+
+**Route**
+
+Exemplo: Tracert 
+
+Mostra as rotas que o computador conhece.
 
