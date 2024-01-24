@@ -42,9 +42,9 @@ Exemplo: Trecert [ IP ]
 
 Usado para mostrar a rota do ping e atéonde o trafego ta chegando.
 
-**Route**
+**route print**
 
-Exemplo: Tracert 
+Exemplo: route print
 
 Mostra as rotas que o computador conhece.
 
