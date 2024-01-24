@@ -13,6 +13,7 @@
 
 [Sete comandos para realizar troubleshooting de redes](https://thiagoti.wordpress.com/2013/07/16/sete-comandos-para-realizar-troubleshooting-de-redes/) <br>
 [Solução de problemas avançada de conectividade de rede sem fio](https://docs.microsoft.com/pt-br/windows/client-management/advanced-troubleshooting-wireless-network-connectivity) <br>
+[Como Rastrear a sua Conexão de Rede com NETSTAT](https://www.youtube.com/watch?v=YCYNSb50EL4) <br>
 
 **Check list para problemas de redes**
 
