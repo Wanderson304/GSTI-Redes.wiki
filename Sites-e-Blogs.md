@@ -7,3 +7,4 @@
 [i7telecom](https://www.i7telecom.com.br/) - Treinamos MIKROTIK <br> 
 [Redes Brasil](https://www.redesbrasil.com/) <br>
 [NETFINDERSBRASILVIDEOS](https://www.youtube.com/@NETFINDERSBRASILVIDEOS/playlists) - [[ TOP ]]
+[Café com redes](https://www.youtube.com/@cafecomredes6493) <br>
