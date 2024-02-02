@@ -6,6 +6,7 @@
 [Modelo OSI e TCP/IP - Como funciona o processo de comunicação em redes. | Redes Brasil](https://www.youtube.com/watch?v=oz8gvGIUKFw) <br>
 
 [Curso de Modelo OSI](https://www.youtube.com/playlist?list=PLAp37wMSBouCyqVtvzLm5JS4dorY-q4uZ) <br>
-[Descomplicando o Modelo OSI](https://www.youtube.com/watch?v=-_U4lX5RTEc&t=4824s) <br> 
+[Descomplicando o Modelo OSI - Parte 1](https://www.youtube.com/watch?v=-_U4lX5RTEc&t=4824s) <br> 
+[Descomplicando o Modelo OSI - Parte 2](https://www.youtube.com/watch?v=tCX2mDF_GM8) <br>
 
 
