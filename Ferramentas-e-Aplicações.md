@@ -1,6 +1,7 @@
 **Ferramentas e Aplicações** 
 
 [mxtoolbox](https://mxtoolbox.com/DnsLookup.aspx) - Kit Ferramenta de DNS <br> 
+[Whats Mydn](https://www.whatsmydns.net/) - Verificar propagação de DNS <br>
 [Whois](https://www.whois.com/) - Ferramenta de conexão PARA RESOLVER DNS <br>
 [PackETH](http://packeth.sourceforge.net/packeth/Home.html) - Software para gerar e enviar pacotes de rede diversos <br>
 [Wireshark](https://www.wireshark.org/) - Capitura de dados de redes<br>
