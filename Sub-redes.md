@@ -10,6 +10,7 @@
 [Cálculo de redes, rede, host e broadcast](https://www.youtube.com/watch?v=LQsBRtoLbOw) - OK <br>
 [SubRede - Subnet IP de Classe C - Como calcular Subredes ](https://www.youtube.com/watch?v=By0IkCcolsc) - OK - **TOP** <br>
 [Segmentação de Rede (Aula 35 a 37)](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/18142776?start=270#questions) - ... <br>
+[Como dividir Redes IPv4 em Sub-redes - data 14/03/2024](https://www.youtube.com/watch?v=S3GElL0hDIo) - [[TOP]]<br>
 
 **Planilhas e ferramentas**
 
