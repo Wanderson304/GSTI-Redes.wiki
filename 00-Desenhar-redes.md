@@ -1,6 +1,8 @@
 **Aplicativos**
 
 [Diagrams](https://app.diagrams.net/) <br>
+[Whimsical](whimsical.com) <br>
+
 [Microsoft Visio On-line](???) <br>
 [leanix](https://www.leanix.net/en/solutions/user-role/enterprise-architects) <br>
 [Netbox](https://docs.netbox.dev/en/stable/) - Desenho e Documentação <br>
