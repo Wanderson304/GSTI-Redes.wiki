@@ -34,6 +34,10 @@ _Montando Rede de Loja do Zero_
 [Projeto de Redes de Computadores - Cisco Packet Tracer](https://www.youtube.com/watch?v=Bz3lYEyaKVI) - **OK** <br>
 [Projeto de Redes de Computadores - CISCO PACKET TRACER I](https://www.youtube.com/watch?v=luhyIkmR_wE&t=2s) - **OK** <br>
 [Mini Projeto Cisco Packet Tracer](https://www.youtube.com/watch?v=XHNiQYsMs8g) - OK <br>
+[REESTRUTURANDO RACK DE LOJA](https://www.youtube.com/watch?v=113bSAyR_jo&list=PLQDrR5NPTWWyVgAOtBR1b30DvzQPNlBLD) <br>
+[REESTRUTURAÇÃO CONSULTÓRIO ODONTOLÓGICO](https://www.youtube.com/watch?v=Tj4wY9b8xHM&list=PLQDrR5NPTWWwSI-4qDgJMSItZk8lfSidR) <br>
+[REESTRUTURAÇÃO POSTO DE COMBUSTÍVEL ](https://www.youtube.com/watch?v=_mHOHIAMrxc&list=PLQDrR5NPTWWyF-U8nZ2mlrrdg9wjH6SbR) <br>
+[Reestruturação de REDE da Clínica ODÔNTICA](https://www.youtube.com/watch?v=l2JbDV5OpFY&list=PLQDrR5NPTWWwh285l2kZJGkQ98tuCqjht) <br>
 
 **Livros**
 
