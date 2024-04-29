@@ -1,7 +1,7 @@
 **Aplicativos**
 
-[Diagrams](https://app.diagrams.net/) <br>
-[Whimsical](whimsical.com) - [[Login com Google]]<br>
+[Diagrams](https://app.diagrams.net/) - [[desenhar arquiteturas complexas]] <br>
+[Whimsical](whimsical.com) - [[Modelo Mental]] - [[Login com Google]]<br>
 
 [Microsoft Visio On-line](???) <br>
 [leanix](https://www.leanix.net/en/solutions/user-role/enterprise-architects) <br>
