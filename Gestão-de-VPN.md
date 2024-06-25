@@ -13,6 +13,7 @@
 5- [Curso prático de VPN com WireGuard® + 3 topologias](https://www.udemy.com/course/wireguard/) <br>
 
 Associado a [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall) <br>
+Associado a [GSTI-Redes/Gestão de VPN](https://github.com/Wanderson304/GSTI-Redes/wiki/Gest%C3%A3o-de-VPN) <br>
 
 **Outros**
 
