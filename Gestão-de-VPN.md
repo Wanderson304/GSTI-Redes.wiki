@@ -4,14 +4,6 @@
 
 **Treinamentos**<br>
 
-1 - [Curso OpenVPN](https://www.youtube.com/watch?v=MYHnsqLxVA4&list=PLlCcEpM_-A5KkK35IWc6QY8jocRWLA9eq) <br>
-2 - [VPN Cliente/Servidor com OpenVPN](https://www.youtube.com/watch?v=QCkBGwGm93o) <br>
-3 - [Servidor VPN com OpenVPN](https://www.udemy.com/course/servidor-openvpn/) <br>
-4.0 - [VPN Cliente/Servidor com OpenVPN](https://www.youtube.com/watch?v=QCkBGwGm93o) <br>
-4.1 -[Access EC2 instance private IP from the external network using VPN | AWS OpenVPN | AWS Security](https://www.youtube.com/watch?v=fRIacc4mAzI) <br>
-5.0 - [How to Setup VPN in AWS? | Configure Open VPN in AWS | AWS VPN Demo | AWS tutorials for beginners](https://www.youtube.com/watch?v=9Lk-ceYpSfU) <br>
-5- [Curso prático de VPN com WireGuard® + 3 topologias](https://www.udemy.com/course/wireguard/) <br>
-
 Associado a [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall) <br>
 Associado a [GSTI-Redes/Gestão de VPN](https://github.com/Wanderson304/GSTI-Redes/wiki/Gest%C3%A3o-de-VPN) <br>
 Associado a [Servidor-de-VPN](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Servidor-de-VPN) <br>
