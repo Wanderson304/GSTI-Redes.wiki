@@ -7,6 +7,16 @@
 [Projeto estruturado de Redes Parte V](https://pt.slideshare.net/bungart/per-parte-5) - **OK** <br>
 [Planejamento e Projeto de Redes de Computadores](https://docente.ifrn.edu.br/diegopereira/disciplinas/2016/planejamento-e-projeto-de-redes-de-computadores) - **Aula 03 - OK**<br>
 
+[Static Routing Using 3 Networks | Cisco Packet Tracer | Networking](https://www.youtube.com/watch?v=6-YucG1_yy8)<br>
+[Redes - ( Interligando 2 roteadores ( Packet Tracer )](https://www.youtube.com/watch?v=fEx_qPy5XZY&list=PLeIu7Um6Oxv1XuFbz7ER9bs4kMWFwQVH8)<br>
+[CCNA - Como configurar roteamento entre VLANs em redes cisco ? [PASSO A PASSO]](https://www.youtube.com/watch?v=SPUMzhH4qSA&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=58)<br>
+[CCNA - Como configurar OSPF no Packet Tracer [ multi area ]](https://www.youtube.com/watch?v=hF24AhWhK38&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=59)<br>
+[CCNA - Como simular uma saída para a Internet [Packet Tracer PASSO A PASSO]](https://www.youtube.com/watch?v=waPtfN8NFDw)<br>
+
+[Computer Switching Projects](https://www.youtube.com/playlist?list=PLvUOx2WG6R7PeAvjRSj--bs91HcwxgMmz)<br>
+[WLAN-Wireless Network  - Project](https://www.youtube.com/watch?v=0dfm9ws9DXI&list=PLvUOx2WG6R7NxRPFD18FxoAZDlv8rGj2N)<br>
+[Real-World Networking Projects](https://www.youtube.com/watch?v=Cbv95OxT1FM&list=PLvUOx2WG6R7PlKlERb5zceXxHfC4P7gJn)<br>
+
 [Rede UTP - Como montar uma Rede de Internet do Zero - Cabeamento UTP #1](https://www.youtube.com/watch?v=e47lCWvxmZg&t=120s) <br>
 [Projeto rede CISCO AULA 3 - FUNDAMENTOS DE REDE](https://www.youtube.com/watch?v=rivqiu7o574) <br>
 [Projeto rede CISCO - AULA 4 - CONSTRUINDO UMA INFRAESTRUTURA DE REDES NA PRÁTICA](https://www.youtube.com/watch?v=xP0bkpwcTJg) <br>
