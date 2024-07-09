@@ -12,8 +12,11 @@ de sites: <br>
 [Ferramenta de conexão de Redes e Banco](https://bytutorial.com/web-tools/test-sql-connectivity) <br>
 [verificarede](http://verificarede.com.br/) - **TOP** <br>
 [Google Pagespeed](https://developers.google.com/speed/pagespeed/insights/?hl=pt-br) - Analisar velocidade do site <br>
-[Calculadora de rede para IPV4](https://www.site24x7.com/pt/tools/ipv4-sub-rede-calculadora.html) <br>
-[Calculadora de rede para IPV4 II](http://jodies.de/ipcalc) <br>
+
+[Calculadora de rede para IPV4 I](https://cidr.xyz/) <br>
+[Calculadora de rede para IPV4 II](https://www.site24x7.com/pt/tools/ipv4-sub-rede-calculadora.html) <br>
+[Calculadora de rede para IPV4 III](http://jodies.de/ipcalc) <br>
+
 [Ferramentas para rastrear IP](https://blog.hosts.green/rastrear-ip/) <br>
 [Validar propagação de site e dominio](https://www.whatsmydns.net/) <br>
 [17 ferramentas que todo profissional de TI deveria conhecer](https://dicasdeinfra.com.br/17-ferramentas-que-todo-profissional-de-ti-deveria-conhecer/) <br>
