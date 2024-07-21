@@ -5,9 +5,9 @@
 [Projeto estruturado de Redes Parte III](https://pt.slideshare.net/bungart/per-parte-3) - **OK** <br>
 [Projeto estruturado de Redes Parte IV](https://pt.slideshare.net/bungart/per-parte-4) - **OK** <br>
 [Projeto estruturado de Redes Parte V](https://pt.slideshare.net/bungart/per-parte-5) - **OK** <br>
-[Planejamento e Projeto de Redes de Computadores](https://docente.ifrn.edu.br/diegopereira/disciplinas/2016/planejamento-e-projeto-de-redes-de-computadores) - **Aula 04 - OK**<br>
+[Planejamento e Projeto de Redes de Computadores](https://docente.ifrn.edu.br/diegopereira/disciplinas/2016/planejamento-e-projeto-de-redes-de-computadores) - OK<br>
 
-[Redes - ( Interligando 2 roteadores ( Packet Tracer )](https://www.youtube.com/watch?v=fEx_qPy5XZY&list=PLeIu7Um6Oxv1XuFbz7ER9bs4kMWFwQVH8) <br>
+[Redes - ( Interligando 2 roteadores ( Packet Tracer )](https://www.youtube.com/watch?v=fEx_qPy5XZY&list=PLeIu7Um6Oxv1XuFbz7ER9bs4kMWFwQVH8) - ... <br>
 [Static Routing Using 3 Networks | Cisco Packet Tracer | Networking](https://www.youtube.com/watch?v=6-YucG1_yy8)<br>
 [CCNA - Como configurar roteamento entre VLANs em redes cisco ? [PASSO A PASSO]](https://www.youtube.com/watch?v=SPUMzhH4qSA&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=58)<br>
 [CCNA - Como configurar OSPF no Packet Tracer [ multi area ]](https://www.youtube.com/watch?v=hF24AhWhK38&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=59)<br>
