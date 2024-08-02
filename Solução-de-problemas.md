@@ -18,6 +18,7 @@ Associado a [CMD-Prompt-de-Comando](https://github.com/Wanderson304/CMD-Prompt-d
 [Sete comandos para realizar troubleshooting de redes](https://thiagoti.wordpress.com/2013/07/16/sete-comandos-para-realizar-troubleshooting-de-redes/) <br>
 [Solução de problemas avançada de conectividade de rede sem fio](https://docs.microsoft.com/pt-br/windows/client-management/advanced-troubleshooting-wireless-network-connectivity) <br>
 [Como Rastrear a sua Conexão de Rede com NETSTAT](https://www.youtube.com/watch?v=YCYNSb50EL4) <br>
+[How to Use the Ping Command for Testing in Windows](https://www.lifewire.com/ping-command-2618099) - [[TOP de mais]] <br>
 
 **Check list para problemas de redes**
 
