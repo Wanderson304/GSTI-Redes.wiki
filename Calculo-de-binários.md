@@ -1,5 +1,6 @@
 **Calculo de binários**
 
+[Conversão Binario, Hexadecimal e Decimal](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/5320230#overview) <br>
 [Como transformar um número Binário em Decimal](https://www.youtube.com/watch?v=zToihF2FE9I) <br>
 [Como transformar um Número Decimal em Binário](https://www.youtube.com/watch?v=mttrG_kbHN4) <br>
 [Binarios](https://www.youtube.com/watch?v=dp9ynjJamoI) <br>
