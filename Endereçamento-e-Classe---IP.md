@@ -7,7 +7,7 @@
 
 **Outros**
 
-[Classe e Endereços de IP](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/5320236?start=15#overview) - [[TOP]] 
+[Classe e Endereços de IP](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/5320236?start=15#overview) - [[TOP]] <br>
 [Tabela de endereçamento IP](https://pplware.sapo.pt/tutoriais/networking/classes-de-endereos-ip-sabe-quais-so/#foobox-1/1/redes1.jpg) <br>
 [Endereçamento de IPs especiais](https://www.udemy.com/course/redes-tcpip/learn/lecture/7009106#overview) <br>
 [Tradução de endereço IP's](https://www.udemy.com/course/redes-tcpip/learn/lecture/14888796#overview) <br>
