@@ -1,5 +1,6 @@
 **Aplicativos**
 
+[Excalidraw](https://excalidraw.com/) - [[Esboço e Desenhos rápidos]] <br>
 [Diagrams](https://app.diagrams.net/) - [[desenhar arquiteturas complexas]] <br>
 [Whimsical](whimsical.com) - [[Modelo Mental]] - [[Login com Google]]<br>
 
