@@ -1,8 +1,20 @@
 **Aplicativos**
 
+_**Excalidraw**_
+
 [Excalidraw](https://excalidraw.com/) - [[Esboço e Desenhos rápidos]] <br>
+
+[EXCALIDRAW [PARTE 1] - Funções básicas para desenhar no Obsidian](https://www.youtube.com/watch?app=desktop&v=I5rzfLYsmRQ) <br>
+[EXCALIDRAW [PARTE 2] - Barra lateral, PDF's e imagens](https://www.youtube.com/watch?v=IRm-Vd4T1yc) <br>
+[EXCALIDRAW [PARTE 3] - Integrando suas notas em markdown](https://www.youtube.com/watch?v=76g71PQwwIE) <br>
+[Visual Studio Code + Excalidraw: criando diagramas de arquitetura](https://www.youtube.com/watch?app=desktop&v=FUPGisFLe0M) <br>
+[Obsidian para Iniciantes](https://www.youtube.com/watch?v=BgzRGat8WfE&list=PL-dDA0NKbGQQwqx-Rl9AQSrCeb3ekr4fX) <br>
+
+_**Diagrams**_
+
 [Diagrams](https://app.diagrams.net/) - [[Desenhar arquiteturas complexas]] <br>
-[Whimsical](whimsical.com) - [[Modelo Mental]] - [[Login com Google]]<br>
+
+**Outros**
 
 [Microsoft Visio On-line](???) <br>
 [leanix](https://www.leanix.net/en/solutions/user-role/enterprise-architects) <br>
