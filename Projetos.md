@@ -23,12 +23,18 @@
 [Projeto rede CISCO - AULA 5 - ATUANDO COMO UM ANALISTA DE REDES](https://www.youtube.com/watch?v=-hCW5jQAd94) <br>
 [COMPLETE Campus Area Network System Design & Implementation- Part 1&2 | Campus Area Network Project](https://www.youtube.com/watch?v=VrfhC9qpN64) <br>
 
+[CCNA - Como simular uma saída para a Internet [Packet Tracer PASSO A PASSO]](https://www.youtube.com/watch?v=waPtfN8NFDw&t=34s) <br>
+[Configuração de equipamentos](https://www.youtube.com/playlist?list=PLdcQAjbpihb-XsSu_sWQvx6b2O0PSPmH4) <br>
+[Construindo uma rede simples](https://www.youtube.com/watch?v=fEx_qPy5XZY&list=PLeIu7Um6Oxv1XuFbz7ER9bs4kMWFwQVH8) <br>
+[Série Cisco - Maratonar](https://www.youtube.com/watch?v=R2LJRXW960I&list=PLORhMrfGD3pyE8aMDhJaWnOzdo0lI2sGZ&index=6) <br>
+[Curso de Cisco Packet Tracer](https://www.youtube.com/playlist?list=PLAp37wMSBouDeR3lBP2SsEe6GC5YW2UIg) <br>
+
 _Montando Rede de Loja do Zero_
 
 [Montando Rede de Loja do Zero - Parte 1](https://www.youtube.com/watch?v=qSq0HOmUouc) <br> 
 [Montando Rede de Loja do Zero - Parte 2](https://www.youtube.com/watch?v=jeDN_cYJYP8) <br> 
 [Montando Rede de Loja do Zero - Parte 3](https://www.youtube.com/watch?v=U01q42LCXho) <br> 
-[Montando Rede de Loja do Zero | FINA](https://www.youtube.com/watch?v=4k654xeXblo) <br> 
+[Montando Rede de Loja do Zero | FINAL](https://www.youtube.com/watch?v=4k654xeXblo) <br> 
 
 [Rede Barata](https://www.youtube.com/watch?v=mTw4GtSBERU&list=PLQDrR5NPTWWyhf5YWmTsG3jGUa3pCU8U_) - Video 3 ...<br>
 [REDE NOVA DO ZERO Galpão](https://www.youtube.com/playlist?list=PLQDrR5NPTWWz995U_IKg6bczle339-Etx) <br>
