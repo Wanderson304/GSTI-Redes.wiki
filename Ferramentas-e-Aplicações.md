@@ -13,6 +13,7 @@ de sites: <br>
 [verificarede](http://verificarede.com.br/) - **TOP** <br>
 [Google Pagespeed](https://developers.google.com/speed/pagespeed/insights/?hl=pt-br) - Analisar velocidade do site <br>
 
+[IP Subnet Calculator](https://www.calculator.net/ip-subnet-calculator.html?cclass=any&csubnet=27&cip=192.168.0.0&ctype=ipv4&printit=0&x=87&y=21) <br>
 [Calculadora de rede para IPV4 I](https://cidr.xyz/) <br>
 [Calculadora de rede para IPV4 II](https://www.site24x7.com/pt/tools/ipv4-sub-rede-calculadora.html) <br>
 [Calculadora de rede para IPV4 III](http://jodies.de/ipcalc) <br>
