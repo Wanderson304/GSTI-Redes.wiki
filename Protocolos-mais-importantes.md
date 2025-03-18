@@ -4,7 +4,7 @@ Associado a [Certificados-SSL](https://github.com/Wanderson304/GSI-Gestao-da-Seg
 
 **Treinamentos**
 
-0 - [Conhecendo o protocolo HTTP](https://www.youtube.com/playlist?list=PLx6gdu4s3nkceYGr8i4H0necTuN_gx8H_) <br>
+0 - [Conhecendo o protocolo HTTP](https://www.youtube.com/playlist?list=PLx6gdu4s3nkceYGr8i4H0necTuN_gx8H_) - Aula 01 - ... <br>
 1 - [SSL Complete Guide 2020: HTTP to HTTPS](https://www.udemy.com/course/ssl-complete-guide/) <br>
 2 - [Certificado SSL WordPress: de HTTP a HTTPS para siempre](https://www.udemy.com/course/certificado-ssl-wordpress-http-https-gratis-certificadossl/) <br> 
 3 - [Setting up Cloudflare for website security and performance](https://www.udemy.com/course/setting-up-cloudflare-for-website-security-and-performance/) <br>
