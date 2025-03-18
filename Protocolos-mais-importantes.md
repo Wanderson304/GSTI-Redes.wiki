@@ -1,5 +1,7 @@
 **Protocolos mais importantes**
 
+Associado a [Certificados-SSL](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Certificados-SSL) <br>
+
 **Treinamentos**
 
 1 - [SSL Complete Guide 2020: HTTP to HTTPS](https://www.udemy.com/course/ssl-complete-guide/) <br>
