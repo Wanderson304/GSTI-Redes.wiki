@@ -18,4 +18,4 @@ Associado a [Certificados-SSL](https://github.com/Wanderson304/GSI-Gestao-da-Seg
 [Serviços clássicos de Rede: HTTP, HTTPS, FTP, TFTP, Telnet, SSH, Syslog, SNMP e DNS](https://www.youtube.com/watch?v=IlqLhdsHTPA&feature=youtu.be) <br>
 [Protocolos - Vídeo](https://www.youtube.com/watch?v=031c04syZLs) <br>
 [5 Best Command Line HTTP Clients for Linux](https://www.tecmint.com/command-line-http-clients-for-linux/#google_vignette) - [[TOP]] <br>
-
+[Install and Use HTTPie on Linux Centos/Ubuntu](https://www.geeksforgeeks.org/install-and-use-httpie-on-linux/) <br>
