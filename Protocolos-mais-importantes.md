@@ -1,6 +1,7 @@
 **Protocolos mais importantes**
 
 Associado a [Certificados-SSL](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Certificados-SSL) <br>
+Associado a [GSTI-Redes-Protocolos](https://github.com/Wanderson304/GSTI-Redes-Protocolos/wiki/00-%E2%80%90-Ferramentas) <br>
 
 **Treinamentos**
 
