@@ -7,6 +7,7 @@
 Associado a [Firewall](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Firewall) <br>
 Associado a [GSTI-Redes/Gestão de VPN](https://github.com/Wanderson304/GSTI-Redes/wiki/Gest%C3%A3o-de-VPN) <br>
 Associado a [Servidor-de-VPN](https://github.com/Wanderson304/GSI-Gestao-da-Seguranca-da-Informacao/wiki/Servidor-de-VPN) <br>
+Associado a [Azure-VPN](https://github.com/Wanderson304/Azure-Redes/wiki/2.0-Azure-VPN) <br>
 
 **Outros**
 
