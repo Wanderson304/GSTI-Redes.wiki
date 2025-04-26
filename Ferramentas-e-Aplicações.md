@@ -1,5 +1,6 @@
 **Ferramentas e Aplicações** 
 
+[GRC DNS](https://www.grc.com/default.htm) - Checar confiabilidade de DNS<br>
 [mxtoolbox](https://mxtoolbox.com/DnsLookup.aspx) - Kit Ferramenta de DNS <br> 
 [Whats Mydn](https://www.whatsmydns.net/) - Verificar propagação de DNS (Mundial)<br>
 [Whois](https://www.whois.com/) - Ferramenta de conexão PARA RESOLVER DNS <br>
