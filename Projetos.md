@@ -13,6 +13,10 @@
 [Redes de Computadores III e Cisco](https://www.youtube.com/watch?v=-3V6-r0oGkw&list=PLBD6aEb9KlCV7TLzmgMoyZn9RUj68qjRI) - Aula 06 - ... <br>
 [Webinar Packet Tracer - Parte 2 | Configurando Rede com VPN](https://www.youtube.com/watch?v=WGrth_kQ0Dw&list=PLI_E2NNVjZLg-z3L3lLGjyN4oJbRCdgdz&index=2) <br>
 
+[Prj - Portfólio de Rede de Computadores 1](https://www.youtube.com/watch?v=34CNiSOf-5o) <br>
+[Prj - Portfólio de Rede de Computadores 2](https://www.youtube.com/watch?v=AdhLdWtoVlI) <br>
+[Prj - Portfólio de Rede de Computadores 3](https://www.youtube.com/watch?v=HcY7D6596p0) <br>
+
 [Static Routing Using 3 Networks | Cisco Packet Tracer | Networking](https://www.youtube.com/watch?v=6-YucG1_yy8)<br>
 [CCNA - Como configurar roteamento entre VLANs em redes cisco ? [PASSO A PASSO]](https://www.youtube.com/watch?v=SPUMzhH4qSA&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=58)<br>
 [CCNA - Como configurar OSPF no Packet Tracer [ multi area ]](https://www.youtube.com/watch?v=hF24AhWhK38&list=PLpK4PFaP2uLGxgemzXfacUu1DxWw_3VXX&index=59)<br>
