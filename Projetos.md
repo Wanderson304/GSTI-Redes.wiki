@@ -12,6 +12,7 @@
 [Redes - ( Interligando 2 roteadores ( Packet Tracer )](https://www.youtube.com/watch?v=fEx_qPy5XZY&list=PLeIu7Um6Oxv1XuFbz7ER9bs4kMWFwQVH8) - OK <br>
 [Redes de Computadores III e Cisco](https://www.youtube.com/watch?v=-3V6-r0oGkw&list=PLBD6aEb9KlCV7TLzmgMoyZn9RUj68qjRI) - Aula 06 - ... <br>
 [Webinar Packet Tracer - Parte 2 | Configurando Rede com VPN](https://www.youtube.com/watch?v=WGrth_kQ0Dw&list=PLI_E2NNVjZLg-z3L3lLGjyN4oJbRCdgdz&index=2) <br>
+[Como Montar UMA REDE EMPRESARIAL no Packet Tracer DO ZERO](https://www.youtube.com/watch?v=YZyNAfMRDBA&list=PL89wgXFi4SSlfQLmUOob8xp1I16TY-1je) <br>
 
 [Prj - Portfólio de Rede de Computadores 1](https://www.youtube.com/watch?v=34CNiSOf-5o) <br>
 [Prj - Portfólio de Rede de Computadores 2](https://www.youtube.com/watch?v=AdhLdWtoVlI) <br>
