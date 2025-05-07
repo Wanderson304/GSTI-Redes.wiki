@@ -35,12 +35,9 @@
 [EVE-NG - Configurando VPN Client \ Acesso Remoto - Roteadores Cisco](https://www.youtube.com/watch?v=uQCj1liaNJ4) <br>
 [Cisco SD-WAN - vManage in EVE-NG](https://www.youtube.com/watch?v=ceHGVXOqm34) <br>
 [Configurar FORTIGATE no EVE-NR ]( https://www.youtube.com/watch?v=v812PZYxn-I) <BR>
-
 [Trabalhando com VPCs](https://www.youtube.com/watch?v=_D9DMhAYmE0) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+
+**Erros** 
+
+[PHP Notice: file_get_contents(): read of 8192 bytes failed with errno=21 Is a directory in /opt/unetlab/html/includes/init.php on line 71](https://www.googlecloudcommunity.com/gc/Google-Cloud-s-operations-suite/opt-unetlab-wrappers-unl-wrapper-a-fixpermissions-Error/m-p/616150/highlight/true) <br>
 
