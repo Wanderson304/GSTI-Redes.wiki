@@ -12,4 +12,6 @@ _Ferramenta para documentação de redes_
 
 **Instalação**
 
-[????]() <br>
+[How to Install NetBox on Rocky Linux 9](https://www.howtoforge.com/how-to-install-netbox-on-rocky-linux-9/) <br>
+
+Parei a instalação na parte de executar o script upgrade.sh
