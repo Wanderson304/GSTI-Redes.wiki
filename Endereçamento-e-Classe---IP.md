@@ -4,6 +4,7 @@
 [Plano de endereçamento IP - parte 1](https://www.youtube.com/watch?v=h74MVDgfYV8) - OK <br>
 [Plano de endereçamento IP - parte 2](https://www.youtube.com/watch?v=_JbLr_C-HLk&list=PLQq8-9yVHyOZXb5gM-LZ1rSLfJY3B7JBq) - OK <br>
 [Endereçamento IPV4 (Internet Protocol)](https://www.youtube.com/watch?v=0XnjQac4jP8&list=PLAp37wMSBouCU49LV0qFbItufigjYk-sp) <br>
+[Determinando IP e a Máscara de Rede](https://www.youtube.com/watch?v=uQTeraG7Lb4&list=PLAp37wMSBouB__-47L4Y8jSsIUzqJIIMz&index=3) <br>
 
 **Outros**
 
