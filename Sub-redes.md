@@ -13,7 +13,7 @@
 [Como dividir Redes IPv4 em Sub-redes - data 14/03/2024](https://www.youtube.com/watch?v=S3GElL0hDIo) - [[TOP]]<br>
 [Sub-redes com 2 redes](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/5325962#overview) - [[TOP]]<br>
 [Sub-redes com 4 redes](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/5320232#overview) - [[TOP]]<br>
-[Cálculo de Sub-Redes - Aula prática](https://www.youtube.com/watch?v=h5JsGKLVLtg&list=PLAp37wMSBouB__-47L4Y8jSsIUzqJIIMz&index=4) <br>
+[Cálculo de Sub-Redes - Aula prática](https://www.youtube.com/watch?v=h5JsGKLVLtg&list=PLAp37wMSBouB__-47L4Y8jSsIUzqJIIMz&index=4) - [[TOP]] <br>
 
 **Planilhas e ferramentas**
 
