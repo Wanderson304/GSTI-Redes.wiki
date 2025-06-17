@@ -2,6 +2,7 @@
 **Sites e Blogs**
 
 [Dltec](https://www.dltec.com.br/curso/redes) - [[Escola TOP]] <br>
+[Dltec](https://www.youtube.com/@DLTECdobrasil/playlists) - Yotube <br>
 [Hackone](https://hackone.com.br/) <br>
 
 [Nic.BR](https://www.youtube.com/@NICbrvideos) - [[Top. Fala muito sobre infra - Maratonar as Séries]] <br> 
