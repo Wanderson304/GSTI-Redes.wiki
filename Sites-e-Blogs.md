@@ -11,3 +11,7 @@
 [Redes Brasil](https://www.redesbrasil.com/) <br>
 [NETFINDERSBRASILVIDEOS](https://www.youtube.com/@NETFINDERSBRASILVIDEOS/playlists) - [[ TOP ]]
 [Café com redes](https://www.youtube.com/@cafecomredes6493) <br>
+
+**Hardware**
+
+[Ev5solucoes](https://www.ev5solucoes.com.br/switch/cisco/fast-ethernet-10100) - Equipamentos baratos <br>
