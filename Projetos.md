@@ -14,6 +14,7 @@
 [Webinar Packet Tracer - Parte 2 | Configurando Rede com VPN](https://www.youtube.com/watch?v=WGrth_kQ0Dw&list=PLI_E2NNVjZLg-z3L3lLGjyN4oJbRCdgdz&index=2) <br>
 [Como Montar UMA REDE EMPRESARIAL no Packet Tracer DO ZERO](https://www.youtube.com/watch?v=YZyNAfMRDBA&list=PL89wgXFi4SSlfQLmUOob8xp1I16TY-1je) <br>
 [Projeto prático de redes com Packet Tracer ](https://www.youtube.com/watch?v=bVUe0HCJjqc&list=PLAp37wMSBouB__-47L4Y8jSsIUzqJIIMz&index=1&pp=iAQB) <br> 
+[Montando um Script para Configurar Portas de Acesso em Switches Cisco - Cortes DlteC](https://www.youtube.com/watch?v=iWPI1yCi8Io) <br>
 
 [Prj - Portfólio de Rede de Computadores 1](https://www.youtube.com/watch?v=34CNiSOf-5o) <br>
 [Prj - Portfólio de Rede de Computadores 2](https://www.youtube.com/watch?v=AdhLdWtoVlI) <br>
