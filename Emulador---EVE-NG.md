@@ -1,5 +1,6 @@
 **Simulador - EVE-NG**
 
+[EVE-NG guia definitivo](https://www.youtube.com/watch?v=0ZSymdv5TZc&t=1144s) <br>
 [Baixar eve-ng](https://www.eve-ng.net/index.php/download/) <br>
 [Emulador de Redes EVE-NG]() <br>
 [Instalando o EVE-NG](https://www.youtube.com/watch?v=17fpe5oqce8) <BR>
