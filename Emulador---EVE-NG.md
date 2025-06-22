@@ -41,6 +41,7 @@
 [Configurar FORTIGATE no EVE-NR ]( https://www.youtube.com/watch?v=v812PZYxn-I) <BR>
 [Trabalhando com VPCs](https://www.youtube.com/watch?v=_D9DMhAYmE0) <br>
 [Instalação do EVE-NG com pfSense](https://www.youtube.com/watch?v=MNi84HjwfqA) <br>
+[INSTALANDO IMAGEM FORTIGATE NO EVE-NG](https://www.youtube.com/watch?v=QAWSCiyG_fc) <br>
 
 **Erros** 
 
