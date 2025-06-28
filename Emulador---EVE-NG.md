@@ -11,6 +11,8 @@
 [Aprenda a instalar imagens de Windows Sever no EVE-NG-aula-1](https://summarynetworks.com/info-tlc/aprenda-a-instalar-imagens-de-windows-sever-no-eve-ng-aula-1/) <br>
 [EVE-NG - Configurando VPN Client \ Acesso Remoto - Roteadores Cisco #EVE-NG](https://www.youtube.com/watch?v=uQCj1liaNJ4) <br>
 [INSTALANDO IMAGEM FORTIGATE NO EVE-NG - LABORATÓRIO FORTINET NO EVE-NG](https://www.youtube.com/watch?v=QAWSCiyG_fc) - [[TOP]] <br>
+
+[Instalando Mikrotik no EVE-NG - Passos](https://www.eve-ng.net/index.php/documentation/howtos/howto-add-mikrotik-cloud-router/) <br>
 [Instalando Mikrotik no EVE-NG](https://www.youtube.com/watch?v=sqhvMWTYz1A) - Links de imagens <br>
 
 **Outros**
