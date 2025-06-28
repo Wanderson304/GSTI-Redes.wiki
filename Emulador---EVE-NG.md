@@ -12,9 +12,6 @@
 [EVE-NG - Configurando VPN Client \ Acesso Remoto - Roteadores Cisco #EVE-NG](https://www.youtube.com/watch?v=uQCj1liaNJ4) <br>
 [INSTALANDO IMAGEM FORTIGATE NO EVE-NG - LABORATÓRIO FORTINET NO EVE-NG](https://www.youtube.com/watch?v=QAWSCiyG_fc) - [[TOP]] <br>
 
-[Instalando Mikrotik no EVE-NG - Passos](https://www.eve-ng.net/index.php/documentation/howtos/howto-add-mikrotik-cloud-router/) <br>
-[Instalando Mikrotik no EVE-NG](https://www.youtube.com/watch?v=sqhvMWTYz1A) - Links de imagens <br>
-
 **Outros**
 
 [Cisco-Images-for-GNS3-and-EVE-NG](https://github.com/hegdepavankumar/Cisco-Images-for-GNS3-and-EVE-NG) - [[top]] <br>
@@ -45,7 +42,10 @@
 [Trabalhando com VPCs](https://www.youtube.com/watch?v=_D9DMhAYmE0) <br>
 [Instalação do EVE-NG com pfSense](https://www.youtube.com/watch?v=MNi84HjwfqA) <br>
 [INSTALANDO IMAGEM FORTIGATE NO EVE-NG](https://www.youtube.com/watch?v=QAWSCiyG_fc) <br>
-[Imagem Microtik Router](https://www.redesbrasil.com/imagem-routeros-para-eve-ngp/) <br>
+
+[Instalando Mikrotik no EVE-NG - Passos](https://www.eve-ng.net/index.php/documentation/howtos/howto-add-mikrotik-cloud-router/) <br>
+[Instalando Mikrotik no EVE-NG](https://www.youtube.com/watch?v=sqhvMWTYz1A) - Links de imagens <br>
+
 
 **Erros** 
 
