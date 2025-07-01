@@ -15,10 +15,10 @@
 [Tradução de endereço IP's](https://www.udemy.com/course/redes-tcpip/learn/lecture/14888796#overview) <br><br>
 
 ![image](https://github.com/user-attachments/assets/57ddd848-77f6-4563-986c-c109c27330b9) <br>
-Fonte: [Udemy/Tio Naldo]() <br>
+Fonte: [Udemy/Tio Naldo]() <br><br>
 
 ![image](https://github.com/user-attachments/assets/cb63c125-9742-45a4-a4c0-063ad9925bb6) <br>
-Fonte: [Udemy/Tio Naldo]() <br>
+Fonte: [Udemy/Tio Naldo]() <br><br>
 
 ![image](https://github.com/user-attachments/assets/ad94e370-e30f-4cee-beca-c7951960deaa) <br>
-Fonte: [DELTEC]() <br>
+Fonte: [DELTEC]() <br><br>
