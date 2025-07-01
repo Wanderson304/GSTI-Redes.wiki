@@ -15,7 +15,10 @@
 [Tradução de endereço IP's](https://www.udemy.com/course/redes-tcpip/learn/lecture/14888796#overview) <br><br>
 
 ![image](https://github.com/user-attachments/assets/57ddd848-77f6-4563-986c-c109c27330b9) <br>
-Fonte: [Udemy/Tio Naldo](https://www.udemy.com/course/mcsa-windows-server-2016-exame-70-741/learn/lecture/12027358?components=add_to_cart%2Cavailable_coupons%2Cbase_purchase_section%2Cbuy_button%2Cbuy_for_team%2Ccacheable_buy_button%2Ccacheable_deal_badge%2Ccacheable_discount_expiration%2Ccacheable_price_text%2Ccacheable_purchase_text%2Ccurated_for_ufb_notice_context%2Ccurriculum_context%2Cdeal_badge%2Cdiscount_expiration%2Cgift_this_course%2Cincentives%2Cinstructor_links%2Clifetime_access_context%2Cmoney_back_guarantee%2Cprice_text%2Cpurchase_tabs_context%2Cpurchase%2Crecommendation%2Credeem_coupon%2Csidebar_container%2Cpurchase_body_container%2Cone_click_checkout&gad_source=1&gclid=CjwKCAiAt5euBhB9EiwAdkXWOyVAyrxXZTmao8yWTGvGDYkF-828dSUSpBnR2LumYxMgHVKVcwYV1xoC3BsQAvD_BwE&utm_campaign=Webindex_Catchall_la.PT_cc.BR&utm_medium=udemyads&utm_source=adwords&utm_term=_._ag_114148736799_._ad_658067503875_._de_c_._dm__._pl__._ti_dsa-390605879971_._li_1031811_._pd__._#overview)
+Fonte: [Udemy/Tio Naldo]() <br>
+
+![image](https://github.com/user-attachments/assets/cb63c125-9742-45a4-a4c0-063ad9925bb6) <br>
+Fonte: [Udemy/Tio Naldo]() <br>
 
 ![image](https://github.com/user-attachments/assets/ad94e370-e30f-4cee-beca-c7951960deaa) <br>
 Fonte: [DELTEC]() <br>
