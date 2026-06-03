@@ -14,3 +14,8 @@
 
 [Switch Gerenciável TP-Link TL-SG3428 (unboxing e configurações)](https://www.youtube.com/watch?v=qtmRnF_K7wk) <br>
 
+**_Claro_**
+
+[????]() <br>
+[????]() <br>
+
