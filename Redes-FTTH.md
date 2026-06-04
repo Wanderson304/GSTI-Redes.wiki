@@ -9,12 +9,12 @@ Associado a [Rede Wi-fi Ubiquiti](https://github.com/Wanderson304/Rede-Wifi-Ubiq
 Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes/wiki/2-Forma%C3%A7%C3%A3o-via-R%C3%A1dio---Wireless) <br>
 Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
-1 - [Curso de Fibra Óptica](https://www.youtube.com/watch?v=zi5G-Tlpia4&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ) <br>
-1 - [Fibra óptica - Entenda como funciona as redes FTTH](https://www.youtube.com/watch?v=7U6soV8vlbw) <br>
-1.1 - [Certificação de Redes FTTH](https://www.youtube.com/watch?v=u_1CzJtKEPE) <br>
-1.2 - [[MINICURSO] OTDR - Certificação TIER 1 e TIER 2](https://www.youtube.com/watch?v=olMJP2tDCWU) <br>
-1.3 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) <br>
-1.3 - [Curso Fibra Óptica](https://www.udemy.com/course/curso-de-fibra-optica-e-redes-fttx-ftth-e-pon/?couponCode=PMNVD2025&utm_campaign=MX_FF-CONV_BR_Search-NB_Keyword_Beta_la.PT_Google&utm_source=google&utm_medium=paid-search&portfolio=Brazil&utm_audience=mx&utm_tactic=nb&utm_term=_._ag_167453266000_._ad_765678770774_._kw_curso+de+redes&utm_content=g&funnel=Conversion&test=&gad_source=1&gad_campaignid=21485318567&gbraid=0AAAAADROdO1VcSana9fg3O7UETeQZV2fM&gclid=Cj0KCQjwof_QBhCgARIsADaMzOehQ7nThhnrWfhzYQMxb1NfZkpftZLAkmUdv3FtyVOelckBkqjjEiAaAsu-EALw_wcB) <br>
+1.0 - [Curso de Fibra Óptica](https://www.youtube.com/watch?v=zi5G-Tlpia4&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ) - OK<br>
+1.2 - [Fibra óptica - Entenda como funciona as redes FTTH](https://www.youtube.com/watch?v=7U6soV8vlbw) - ... <br>
+1.3 - [Certificação de Redes FTTH](https://www.youtube.com/watch?v=u_1CzJtKEPE) <br>
+1.4 - [[MINICURSO] OTDR - Certificação TIER 1 e TIER 2](https://www.youtube.com/watch?v=olMJP2tDCWU) <br>
+1.5 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) <br>
+1.6 - [Curso Fibra Óptica](https://www.udemy.com/course/curso-de-fibra-optica-e-redes-fttx-ftth-e-pon/?couponCode=PMNVD2025&utm_campaign=MX_FF-CONV_BR_Search-NB_Keyword_Beta_la.PT_Google&utm_source=google&utm_medium=paid-search&portfolio=Brazil&utm_audience=mx&utm_tactic=nb&utm_term=_._ag_167453266000_._ad_765678770774_._kw_curso+de+redes&utm_content=g&funnel=Conversion&test=&gad_source=1&gad_campaignid=21485318567&gbraid=0AAAAADROdO1VcSana9fg3O7UETeQZV2fM&gclid=Cj0KCQjwof_QBhCgARIsADaMzOehQ7nThhnrWfhzYQMxb1NfZkpftZLAkmUdv3FtyVOelckBkqjjEiAaAsu-EALw_wcB) <br>
 
 2 - [MEU 1º PROJETO DE FIBRA - 5 Dicas essenciais que todo Projetista de Redes Ópticas Deveria Saber!](https://www.youtube.com/watch?v=hAVY8iTIcPo) <br>
 3 - [Soluções para Provedores - REDE Fibra Óptica, Gpon , Epon (Intelbras)](https://www.youtube.com/watch?v=jrva1qKQcwM) <br>
