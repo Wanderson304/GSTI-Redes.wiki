@@ -10,8 +10,11 @@ Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes
 Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
 1 - [Curso de Fibra Óptica](https://www.youtube.com/watch?v=zi5G-Tlpia4&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ) <br>
+1 - [Fibra óptica - Entenda como funciona as redes FTTH](https://www.youtube.com/watch?v=7U6soV8vlbw) <br>
 1.1 - [Certificação de Redes FTTH](https://www.youtube.com/watch?v=u_1CzJtKEPE) <br>
 1.2 - [[MINICURSO] OTDR - Certificação TIER 1 e TIER 2](https://www.youtube.com/watch?v=olMJP2tDCWU) <br>
+1.3 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) <br>
+1.3 - [Curso Fibra Óptica](https://www.udemy.com/course/curso-fibra-optica-montagem-rede-ftth/?utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_Beta_la.PT_Google&utm_source=google&utm_medium=paid-search&portfolio=Brazil&utm_audience=mx&utm_tactic=nb&utm_term=_._ag_164619374106_._ad_706585633334_._kw_&utm_content=g&funnel=Conversion&test=&gad_source=1&gad_campaignid=21497093485&gbraid=0AAAAADROdO3YaMHz-NC7L_4-_CAytFllD&gclid=Cj0KCQjwof_QBhCgARIsADaMzOeXnvO5TMBiJbCkNBAlbustE1_YnS1c4nbVho79M7mhJqNmIDzjyggaAnN6EALw_wcB&couponCode=PMNVD2025) <br>
 
 2 - [MEU 1º PROJETO DE FIBRA - 5 Dicas essenciais que todo Projetista de Redes Ópticas Deveria Saber!](https://www.youtube.com/watch?v=hAVY8iTIcPo) <br>
 3 - [Soluções para Provedores - REDE Fibra Óptica, Gpon , Epon (Intelbras)](https://www.youtube.com/watch?v=jrva1qKQcwM) <br>
