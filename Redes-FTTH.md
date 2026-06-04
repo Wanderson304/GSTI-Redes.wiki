@@ -26,6 +26,10 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 9 - [PROJETOS DE FIBRA ÓPTICA | COMO PROJETAR COM CUSTOS OTIMIZADOS](https://www.youtube.com/watch?v=2_0K5xTvsBs) <br>
 10 -[Projetos FTTH no Google Earth na Prática](https://www.youtube.com/watch?v=WVH51q7NkTE) <br>
 
+11 - [FORMAÇÃO FIBRA ÓPTICADO ZERO](https://fiberschool.com.br/fibra-optica) <br>
+12 - [FORMAÇÃO Técnico de Fusão & Certificação de redes de FIBRA ÓPTICA](https://fiberschool.com.br/tecnico-de-fusao) <br>
+13 - [FORMAÇÃO PROJETOS FTTH 3.0](https://fiberschool.com.br/projetos-ftth) <br>
+
 **Outros**
 
 [Ferramentas para trabalhar com Fibra Optica](https://www.youtube.com/watch?v=MViF9XsDoK0&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ&index=27) - [[BASE]] <br>
