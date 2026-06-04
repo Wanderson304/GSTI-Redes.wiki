@@ -10,7 +10,7 @@ Associado a [Rede Wi-fi Mikrotik](https://github.com/Wanderson304/Mikrotik-Redes
 Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wiki/Forma%C3%A7%C3%A3o) <br>
 
 1.0 - [Curso de Fibra Óptica](https://www.youtube.com/watch?v=zi5G-Tlpia4&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ) - OK<br>
-1.2 - [Fibra óptica - Entenda como funciona as redes FTTH](https://www.youtube.com/watch?v=7U6soV8vlbw) - OK <br>
+1.2 - [Fibra óptica - Entenda como funciona as redes FTTH](https://www.youtube.com/watch?v=7U6soV8vlbw) - [[BASE]] - OK <br>
 1.3 - [Certificação de Redes FTTH](https://www.youtube.com/watch?v=u_1CzJtKEPE) - ... <br>
 1.4 - [[MINICURSO] OTDR - Certificação TIER 1 e TIER 2](https://www.youtube.com/watch?v=olMJP2tDCWU) <br>
 1.5 - [Da OLT a ONU. Conheça todos os componentes de uma rede FTTH](https://www.youtube.com/watch?v=KGLGnKj8wPA&t=22s) <br>
