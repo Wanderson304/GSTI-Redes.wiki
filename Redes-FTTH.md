@@ -29,7 +29,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 **Outros**
 
 [Ferramentas para trabalhar com Fibra Optica](https://www.youtube.com/watch?v=MViF9XsDoK0&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ&index=27) - [[BASE]] <br>
-[Ferramentas de de Aferição](https://www.youtube.com/watch?v=9Q6OGfnFTH4&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ&index=28) <br>
+[Ferramentas de de Aferição](https://www.youtube.com/watch?v=9Q6OGfnFTH4&list=PLdSuBovgL_o4R4qZ8_jksO782tgv4EpXJ&index=28) - [[BASE]] <br>
 
 [INSTALAÇÃO DE FIBRA ÓPTICA NA CASA DO CLIENTE | ANDERSON BEZERRA](https://www.youtube.com/watch?v=HXZY0N85umI) <br>
 [COMO FAZER UMA INSTALAÇÃO DE FIBRA OPTICA FTTH FTTX / AO ESTILO LOUCOS DA TELECOM !!](https://www.youtube.com/watch?v=gcDQhJYEcww) <br>
