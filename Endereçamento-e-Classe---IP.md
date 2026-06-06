@@ -7,6 +7,10 @@
 [Endereçamento IPV4 (Internet Protocol)](https://www.youtube.com/watch?v=0XnjQac4jP8&list=PLAp37wMSBouCU49LV0qFbItufigjYk-sp) <br>
 [Determinando IP e a Máscara de Rede](https://www.youtube.com/watch?v=uQTeraG7Lb4&list=PLAp37wMSBouB__-47L4Y8jSsIUzqJIIMz&index=3) <br>
 
+[Entenda a diferença entre IP FIXO e IP PÚBLICO](https://www.youtube.com/watch?v=suaas7Nda0M) - [[BASE]] <br>
+[IP PÚBLICO vs IP PRIVADO – Qual a Diferença entre os dois tipos de IP's](https://www.youtube.com/watch?v=vKsCp7n2q08)  - [[BASE]] <br>
+[Como descobrir se o IP é PÚBLICO ou PRIVADO?](https://www.youtube.com/watch?v=8_OWGIJS2yw)  - [[BASE]] <br>
+
 **Outros**
 
 [Classe e Endereços de IP](https://www.udemy.com/course/curso-completo-cisco-ccnav3-200-125/learn/lecture/5320236?start=15#overview) - [[TOP]] <br>
