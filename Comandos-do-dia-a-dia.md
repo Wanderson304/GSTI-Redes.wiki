@@ -96,7 +96,7 @@ Hostname <br>
 **Exibir endereço e IP do servidor associados ao dispositivo** <br>
 NSLookup <br>
 
-**teste de ping com perda de pacote**
+**Teste de ping com perda de pacote**
 
 Obs. 1024 é o tamanho do pacote.
 
