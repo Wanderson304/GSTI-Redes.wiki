@@ -23,3 +23,4 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [COMO INSTALAR E CONFIGURAR REPETIDOR WIFI PELO CELULAR (Wi-Fi REPEATER)](https://www.youtube.com/watch?v=jXj-milZZCU) <br>
 [DEU RUIM? REPETIDOR DE SINAL WIFI BARATO, VALE A PENA? UNBOXING + INSTALAÇÃO (PASSO A PASSO)](https://www.youtube.com/watch?v=h8C1zqteTz8) <br>
 [Como configurar um repetidor COM CABO - RJ45 📶 Configurar Repetidor via Cabo](https://www.youtube.com/watch?v=TZIdC5PaD1s) <br>
+[COMO INSTALAR E CONFIGURAR REPETIDOR WIFI COM CABO DE REDE PELO CELULAR (Wi-Fi REPEATER](https://www.youtube.com/watch?v=IEZg_2xVQfg) <br>
