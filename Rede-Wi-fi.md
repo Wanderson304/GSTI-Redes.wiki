@@ -31,4 +31,5 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [REPETIDOR DE SINAL WIFI ou SISTEMA MESH ▶ Qual é Melhor? [MOSTREI TUDO]](https://www.youtube.com/watch?v=sltZOfaIE0w) <br>
 [A MELHOR rede MESH que já usei: Deco BE65 Wi-Fi 7!](https://www.youtube.com/watch?v=-qno_ByR8fc) - [[BASE]] <br>
 
+[Kit Access Point Deco M5 Sistema Wi-Fi Mesh 3 Unidades TP-Link](https://www.mercadolivre.com.br/kit-access-point-deco-m5-sistema-wi-fi-mesh-3-unidades-tp-link/p/MLB8063122?product_trigger_id=MLB17331206&picker=true&quantity=1#reviews) - Melhor opção de compra <br>
 
