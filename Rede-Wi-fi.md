@@ -15,3 +15,4 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 **Mash ZTE**
 
 [Configuração rápida do Roteador Mesh ZTE da Claro Net](https://www.youtube.com/watch?v=KULNQmWSA8w) - [[BASE]] <br> 
+[CLARO WI-FI MESH - Tutorial Como Instalar e Configurar ZTE H196A](https://www.youtube.com/watch?v=Xu47mijPCPM) <br>
