@@ -1,6 +1,7 @@
 **Ferramentas e Aplicações** 
 
 [NetScanTools]() - Escaneia todos os IPs da rede <br>
+[You get signal](https://www.youtube.com/watch?v=qMBOLJKC7Rk) - Porta - Teste se uma URL repode em uma porta especifica <br>
 [GRC DNS](https://www.grc.com/default.htm) - Checar confiabilidade de DNS<br>
 [mxtoolbox](https://mxtoolbox.com/DnsLookup.aspx) - Kit Ferramenta de DNS <br> 
 [Whats Mydn](https://www.whatsmydns.net/) - Verificar propagação de DNS (Mundial)<br>
