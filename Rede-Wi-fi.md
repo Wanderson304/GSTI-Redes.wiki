@@ -34,4 +34,5 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Kit Access Point Deco M5 Sistema Wi-Fi Mesh 3 Unidades TP-Link](https://www.mercadolivre.com.br/kit-access-point-deco-m5-sistema-wi-fi-mesh-3-unidades-tp-link/p/MLB8063122?product_trigger_id=MLB17331206&picker=true&quantity=1#reviews) - Melhor opção de compra <br>
 [Configurando seu Sistema Wi-Fi Mesh - TP-LINK DECO M5](https://www.youtube.com/watch?v=bSkMGZNqRvU) - [[BASE]] <br>
 [Como Configurar e Instalar Deco M5 Tp-Link Roteador Mesh Wifi Longo Alcance](https://www.youtube.com/watch?v=NsF7x3_QFUs) - [[BASE]] <br>
+[Manual Deco M5](https://www.tp-link.com/us/user-guides/deco-m5_v2&v3/more-features-on-deco#ug-sub-title-14) - [[BASE]] <br>
 
