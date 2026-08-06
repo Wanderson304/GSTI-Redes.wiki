@@ -24,3 +24,11 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [DEU RUIM? REPETIDOR DE SINAL WIFI BARATO, VALE A PENA? UNBOXING + INSTALAÇÃO (PASSO A PASSO)](https://www.youtube.com/watch?v=h8C1zqteTz8) <br>
 [Como configurar um repetidor COM CABO - RJ45 📶 Configurar Repetidor via Cabo](https://www.youtube.com/watch?v=TZIdC5PaD1s) <br>
 [COMO INSTALAR E CONFIGURAR REPETIDOR WIFI COM CABO DE REDE PELO CELULAR (Wi-Fi REPEATER](https://www.youtube.com/watch?v=IEZg_2xVQfg) <br>
+
+**Mash**
+
+[Repetidor Wi-Fi vs Rede Mesh: Qual é a Melhor Escolha para Sua Casa?](https://www.youtube.com/watch?v=xjyJWDLjbes) <br>
+[REPETIDOR DE SINAL WIFI ou SISTEMA MESH ▶ Qual é Melhor? [MOSTREI TUDO]](https://www.youtube.com/watch?v=sltZOfaIE0w) <br>
+[A MELHOR rede MESH que já usei: Deco BE65 Wi-Fi 7!](https://www.youtube.com/watch?v=-qno_ByR8fc) - [[BASE]] <br>
+
+
