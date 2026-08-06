@@ -21,3 +21,4 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 
 [COMO INSTALAR E CONFIGURAR REPETIDOR WIFI PELO CELULAR!!](https://www.youtube.com/watch?v=WQfgDOATTUA) <br>
 [COMO INSTALAR E CONFIGURAR REPETIDOR WIFI PELO CELULAR (Wi-Fi REPEATER)](https://www.youtube.com/watch?v=jXj-milZZCU) <br>
+[DEU RUIM? REPETIDOR DE SINAL WIFI BARATO, VALE A PENA? UNBOXING + INSTALAÇÃO (PASSO A PASSO)](https://www.youtube.com/watch?v=h8C1zqteTz8) <br>
