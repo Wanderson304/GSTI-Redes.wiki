@@ -16,3 +16,8 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 
 [Configuração rápida do Roteador Mesh ZTE da Claro Net](https://www.youtube.com/watch?v=KULNQmWSA8w) - [[BASE]] <br> 
 [CLARO WI-FI MESH - Tutorial Como Instalar e Configurar ZTE H196A](https://www.youtube.com/watch?v=Xu47mijPCPM) <br>
+
+**Repetidor de Wifi XZY**
+
+[COMO INSTALAR E CONFIGURAR REPETIDOR WIFI PELO CELULAR!!](https://www.youtube.com/watch?v=WQfgDOATTUA) <br>
+[COMO INSTALAR E CONFIGURAR REPETIDOR WIFI PELO CELULAR (Wi-Fi REPEATER)](https://www.youtube.com/watch?v=jXj-milZZCU) <br>
