@@ -38,5 +38,5 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [Configurando seu Sistema Wi-Fi Mesh - TP-LINK DECO M5](https://www.youtube.com/watch?v=bSkMGZNqRvU) - [[BASE]] <br>
 [Como Configurar e Instalar Deco M5 Tp-Link Roteador Mesh Wifi Longo Alcance](https://www.youtube.com/watch?v=NsF7x3_QFUs) - [[BASE]] <br>
 [Como Configurar e Instalar Deco M5](https://www.youtube.com/watch?v=CwaSS2ZOP0Q) - [[TOP]] <br>
-
+[Deco M5 configurações avançadas](https://www.youtube.com/watch?v=_1fLQvlrl44) - [[TOP]] <br>
 
