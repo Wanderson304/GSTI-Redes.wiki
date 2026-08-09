@@ -8,4 +8,5 @@
 [COMO MONTAR RACK | PARTE 04 | CABEAMENTO ESTRUTURADO](https://www.youtube.com/watch?v=Dh-8R4HP-7s) <br>
 [MONTANDO RACK 44U LEGRAND | PROJETO JS PEÇAS | Parte 6](https://www.youtube.com/watch?v=RkO8UYThwD4&t=36s) <br>
 [O RACK LEGRAND | 44u de Organização e Detalhamento | PROJETO JS PEÇAS | FINAL](https://www.youtube.com/watch?v=8j7LJfVeoe4&t=12s) <br>
+[RACK PARA CFTV ANALÓGICO](https://www.youtube.com/watch?v=L1mb-aofm8o) <br>
 
