@@ -34,8 +34,8 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 **Mash TP-Link Deco M5**
 
 [Manual Deco M5](https://www.tp-link.com/us/user-guides/deco-m5_v2&v3/more-features-on-deco#ug-sub-title-14) - [[BASE]] <br>
-
 [Kit Access Point Deco M5 Sistema Wi-Fi Mesh 3 Unidades TP-Link](https://www.mercadolivre.com.br/kit-access-point-deco-m5-sistema-wi-fi-mesh-3-unidades-tp-link/p/MLB8063122?product_trigger_id=MLB17331206&picker=true&quantity=1#reviews) - Melhor opção de compra <br>
+
 [Configurando seu Sistema Wi-Fi Mesh - TP-LINK DECO M5](https://www.youtube.com/watch?v=bSkMGZNqRvU) - [[BASE]] <br>
 [Como Configurar e Instalar Deco M5 Tp-Link Roteador Mesh Wifi Longo Alcance](https://www.youtube.com/watch?v=NsF7x3_QFUs) - [[BASE]] <br>
 [Como Configurar e Instalar Deco M5](https://www.youtube.com/watch?v=CwaSS2ZOP0Q) - [[TOP]] <br>
@@ -44,8 +44,8 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 **Mash TP-Link Deco X10**
 
 [Manual Mash TP-Link Deco X10](https://www.tp-link.com/br/support/download/) <br>
-
 [Mash TP-Link Deco X10](https://www.mercadolivre.com.br/tp-link-deco-x102-pack-roteador-mesh-wifi6-ax1500-cobre-ate-360m/p/MLB50688873?product_trigger_id=MLB49278422&pdp_filters=item_id%3AMLB5619042806&applied_product_filters=MLB50688873&picker=true&attributes=COLOR%3AMLB51165965%2CUNITS_PER_PACK%3AMLB50688873&matt_tool=38524122&ua=lvsckFlilTgpra6mywXmrLi_78qQR7XXexs2zBk9DxfDtWA&quantity=1) - Melhor opção de compra <br>
+
 [DECO X10 É O NOVO E MELHOR ROTEADOR MESH PARA QUEM NÃO ENTENDE DE WI-FI!](https://www.youtube.com/watch?v=PAXPyBnT3i0) <br>
 [NOVO ROTEADOR TP-LINK DECO X10 - WI-FI 6 E ALTA VELOCIDADE NA CASA TODA COM REDE MESH](https://www.youtube.com/watch?v=zCqs6rSHP4w) <br>
 [ROTEADOR WI-FI BOM E BARATO? TESTEI O TP-LINK! Deco X10](https://www.youtube.com/watch?v=mHkt1cSh0dQ) <br>
