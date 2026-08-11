@@ -43,7 +43,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 
 **Mash TP-Link Deco X10**
 
-[Manual Mash TP-Link Deco X10](https://www.tp-link.com/br/support/download/) <br>
+[Manual Mash TP-Link Deco X10](https://www.tp-link.com/br/support/download/) - [[BASE]] <br>
 [Mash TP-Link Deco X10](https://www.mercadolivre.com.br/tp-link-deco-x102-pack-roteador-mesh-wifi6-ax1500-cobre-ate-360m/p/MLB50688873?product_trigger_id=MLB49278422&pdp_filters=item_id%3AMLB5619042806&applied_product_filters=MLB50688873&picker=true&attributes=COLOR%3AMLB51165965%2CUNITS_PER_PACK%3AMLB50688873&matt_tool=38524122&ua=lvsckFlilTgpra6mywXmrLi_78qQR7XXexs2zBk9DxfDtWA&quantity=1) - Melhor opção de compra <br>
 
 [DECO X10 É O NOVO E MELHOR ROTEADOR MESH PARA QUEM NÃO ENTENDE DE WI-FI!](https://www.youtube.com/watch?v=PAXPyBnT3i0) <br>
