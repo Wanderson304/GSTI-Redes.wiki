@@ -31,12 +31,20 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 [REPETIDOR DE SINAL WIFI ou SISTEMA MESH ▶ Qual é Melhor? [MOSTREI TUDO]](https://www.youtube.com/watch?v=sltZOfaIE0w) <br>
 [A MELHOR rede MESH que já usei: Deco BE65 Wi-Fi 7!](https://www.youtube.com/watch?v=-qno_ByR8fc) - [[BASE]] <br>
 
-**Mash TP-Link**
+**Mash TP-Link Deco M5**
 
 [Manual Deco M5](https://www.tp-link.com/us/user-guides/deco-m5_v2&v3/more-features-on-deco#ug-sub-title-14) - [[BASE]] <br>
+
 [Kit Access Point Deco M5 Sistema Wi-Fi Mesh 3 Unidades TP-Link](https://www.mercadolivre.com.br/kit-access-point-deco-m5-sistema-wi-fi-mesh-3-unidades-tp-link/p/MLB8063122?product_trigger_id=MLB17331206&picker=true&quantity=1#reviews) - Melhor opção de compra <br>
 [Configurando seu Sistema Wi-Fi Mesh - TP-LINK DECO M5](https://www.youtube.com/watch?v=bSkMGZNqRvU) - [[BASE]] <br>
 [Como Configurar e Instalar Deco M5 Tp-Link Roteador Mesh Wifi Longo Alcance](https://www.youtube.com/watch?v=NsF7x3_QFUs) - [[BASE]] <br>
 [Como Configurar e Instalar Deco M5](https://www.youtube.com/watch?v=CwaSS2ZOP0Q) - [[TOP]] <br>
 [Deco M5 configurações avançadas](https://www.youtube.com/watch?v=_1fLQvlrl44) - [[TOP]] <br>
 
+**Mash TP-Link Deco X10**
+
+[Manual Mash TP-Link Deco X10](https://www.tp-link.com/br/support/download/) <br>
+
+[]() <br>
+[]() <br>
+[]() <br>
