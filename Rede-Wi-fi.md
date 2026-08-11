@@ -45,6 +45,8 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 
 [Manual Mash TP-Link Deco X10](https://www.tp-link.com/br/support/download/) <br>
 
-[]() <br>
-[]() <br>
-[]() <br>
+[DECO X10 É O NOVO E MELHOR ROTEADOR MESH PARA QUEM NÃO ENTENDE DE WI-FI!](https://www.youtube.com/watch?v=PAXPyBnT3i0) <br>
+[NOVO ROTEADOR TP-LINK DECO X10 - WI-FI 6 E ALTA VELOCIDADE NA CASA TODA COM REDE MESH](https://www.youtube.com/watch?v=zCqs6rSHP4w) <br>
+[ROTEADOR WI-FI BOM E BARATO? TESTEI O TP-LINK! Deco X10](https://www.youtube.com/watch?v=mHkt1cSh0dQ) <br>
+[Roteador Mesh Wifi6 P-Link Deco X10 (3-pack) - Review completo; instalação, dicas e testes](https://www.youtube.com/watch?v=83QfxzkEK5M) <br>
+[Tá na mão: Deco X10 (rede mesh)](https://www.youtube.com/watch?v=BCQNlVBK7S8) <br>
