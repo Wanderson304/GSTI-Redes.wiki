@@ -58,6 +58,8 @@ _Montando Rede de Loja do Zero_
 [AULA 1 - BASE PREPARATÓRIA PARA O PROJETO](https://www.youtube.com/watch?v=46IPeQMCFWY)<br>
 [AULA 2 - CONSTRUINDO UM PROJETO DE REDE DO ZERO](https://www.youtube.com/watch?v=wNhvIsJkHMw)<br>
 
+[Projeto de rede cabeada e Wi-Fi | Workshop Rack no Capricho (Aula 01)](https://www.youtube.com/watch?v=fOgSbZH_loA) - 2026 <br>
+
 **Vídeos - Maratonas**
 
 [Projeto de Redes de Computadores - Cisco Packet Tracer](https://www.youtube.com/watch?v=Bz3lYEyaKVI) - **OK** <br>
