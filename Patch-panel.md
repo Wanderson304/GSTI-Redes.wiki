@@ -6,4 +6,4 @@ Associado [GSTI-Redes/Cabeamento](https://github.com/Wanderson304/GSTI-Redes/wik
 [Patch Panel 24 portas Cat6 + Bônus](https://www.youtube.com/watch?v=ruIxPmUFDoE&t=83s) <br>
 [Patch Panel - Pra que serve e como crimpar](https://www.youtube.com/watch?v=VIGPH7ydgcw) - [[BASE]] <br>
 [Carregado ou Descarregado? PATCH PANEL no Capricho](https://www.youtube.com/watch?v=apkCpaxVAzQ) - [[BASE]] <br>
-[Crimpagem Patch Panel](https://www.youtube.com/watch?v=iPouXvcBGlQ) - [[BASE]] <br>
+[Crimpagem Patch Panel - Mão na Massa](https://www.youtube.com/watch?v=iPouXvcBGlQ) - [[BASE]] <br>
