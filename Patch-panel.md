@@ -5,3 +5,5 @@ Associado [GSTI-Redes/Cabeamento](https://github.com/Wanderson304/GSTI-Redes/wik
 [Como montar um patch panel e qual sua função.](https://www.youtube.com/watch?v=Q8AX2oT5otU) <br> 
 [Patch Panel 24 portas Cat6 + Bônus](https://www.youtube.com/watch?v=ruIxPmUFDoE&t=83s) <br>
 [Patch Panel - Pra que serve e como crimpar](https://www.youtube.com/watch?v=VIGPH7ydgcw) - [[BASE]] <br>
+[Carregado ou Descarregado? PATCH PANEL no Capricho](https://www.youtube.com/watch?v=apkCpaxVAzQ) - [[BASE]] <br>
+[Crimpagem Patch Panel](https://www.youtube.com/watch?v=iPouXvcBGlQ) - [[BASE]] <br>
