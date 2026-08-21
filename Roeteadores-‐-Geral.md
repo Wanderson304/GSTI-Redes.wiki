@@ -1,16 +1,6 @@
 **Roteadores**
 
-[COoocar aqui o geral]() <br>
-
-**_Intelbras_**
-
-????
-
-**_TP-Link_**
-
-????
-
-**_Claro_**
+Associado a [Provedor de Internet/Roteadores](https://github.com/Wanderson304/GST-Gestao-de-Provedor-de-Internet/wiki/Roteadores) <br>
 
 ????
 
