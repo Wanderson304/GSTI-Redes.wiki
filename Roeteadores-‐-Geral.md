@@ -1,6 +1,6 @@
 **Roteadores**
 
-[COlocar aqui o geral]() <br>
+[COoocar aqui o geral]() <br>
 
 **_Intelbras_**
 
