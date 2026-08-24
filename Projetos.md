@@ -11,7 +11,7 @@
 [Como criar servidor DHCP, HTTP e DNS no simulador de redes Packet Tracer](https://www.youtube.com/watch?v=QCP73m0gLUI) - OK <br>
 [Redes - ( Interligando 2 roteadores ( Packet Tracer )](https://www.youtube.com/watch?v=fEx_qPy5XZY&list=PLeIu7Um6Oxv1XuFbz7ER9bs4kMWFwQVH8) - OK <br>
 [Redes de Computadores III e Cisco](https://www.youtube.com/watch?v=-3V6-r0oGkw&list=PLBD6aEb9KlCV7TLzmgMoyZn9RUj68qjRI) - OK <br>
-[Webinar Packet Tracer - | Configurando Rede com VPN](https://www.youtube.com/watch?v=WGrth_kQ0Dw&list=PLI_E2NNVjZLg-z3L3lLGjyN4oJbRCdgdz&index=2) - Noção completa de redes, VLAN e Wan - Aula 2 - 10:00 <br>
+[Webinar Packet Tracer - | Configurando Rede com VPN](https://www.youtube.com/watch?v=WGrth_kQ0Dw&list=PLI_E2NNVjZLg-z3L3lLGjyN4oJbRCdgdz&index=2) - Noção completa de redes, VLAN, WAN e Trunk - Aula 2 - 10:00 <br>
 [Como Montar UMA REDE EMPRESARIAL no Packet Tracer DO ZERO](https://www.youtube.com/watch?v=YZyNAfMRDBA&list=PL89wgXFi4SSlfQLmUOob8xp1I16TY-1je) <br>
 [Projeto prático de redes com Packet Tracer ](https://www.youtube.com/watch?v=bVUe0HCJjqc&list=PLAp37wMSBouB__-47L4Y8jSsIUzqJIIMz&index=1&pp=iAQB) <br> 
 [Montando um Script para Configurar Portas de Acesso em Switches Cisco - Cortes DlteC](https://www.youtube.com/watch?v=iWPI1yCi8Io) <br>
