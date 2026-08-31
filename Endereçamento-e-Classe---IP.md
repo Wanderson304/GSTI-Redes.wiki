@@ -25,4 +25,6 @@ Fonte: [Udemy/Tio Naldo]() <br><br>
 Fonte: [Udemy/Tio Naldo]() <br><br>
 
 ![image](https://github.com/user-attachments/assets/ad94e370-e30f-4cee-beca-c7951960deaa) <br>
+<img width="492" height="323" alt="image" src="https://github.com/user-attachments/assets/b6b59165-2547-45d1-9611-08abaf9ccb33" />
+
 Fonte: [DELTEC]() <br><br>
