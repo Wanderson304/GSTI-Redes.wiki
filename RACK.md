@@ -20,3 +20,6 @@
 [Organizando rack de CFTV](https://www.youtube.com/shorts/MoUY01WPJ0Y) <br>
 [Rack Vertical da Metal Nobre aqui na Di Pauli](https://www.youtube.com/shorts/dXS4XJiR2QM) - [[BASE]] <br>
 [Rack vertical Intelbras organizado](https://www.youtube.com/shorts/2EiMUPFw7Ko) - [[BASE]] <br>
+
+<img width="581" height="614" alt="image" src="https://github.com/user-attachments/assets/42c38b34-95fa-4609-a8ca-3c602fa24405" />
+
