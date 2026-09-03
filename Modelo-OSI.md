@@ -10,4 +10,9 @@
 [Descomplicando o Modelo OSI - Parte 1](https://www.youtube.com/watch?v=-_U4lX5RTEc&t=4824s) <br> 
 [Descomplicando o Modelo OSI - Parte 2](https://www.youtube.com/watch?v=tCX2mDF_GM8) <br>
 
+**Anotações**
+
+<img width="493" height="633" alt="image" src="https://github.com/user-attachments/assets/3be22a43-67d4-46aa-a288-0f0ed79d974a" />
+
+
 
