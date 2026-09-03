@@ -11,6 +11,8 @@
 
 **CFTV**
 
+Associado a [Cabeamento/Rack](https://github.com/Wanderson304/SGI-CFTV/wiki/Cabeamento) <br>
+
 [RACK PARA CFTV ANALÓGICO](https://www.youtube.com/watch?v=L1mb-aofm8o) - [[BASE]] <br>
 [Exemplo de montagem de Rack para CFTV](https://www.instagram.com/reel/Dcrk5mHxEA5/?utm_source=ig_web_copy_link&igsi=NTc4MTIwNjQ2YQ==) - [[BASE]] <br>
 [Preparação de rack](https://www.youtube.com/watch?v=Te-PZiL6DnY) - [[TOP]] <br>
