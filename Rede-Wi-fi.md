@@ -14,7 +14,7 @@ Associado a [Redes Intelbras](https://github.com/Wanderson304/Redes-Intelbras/wi
 **Formação**
 
 [Tudo sobre Redes Wi-Fi para empresas (Treinamento completo)](https://cftvlucrativo.lovable.app/aula/l13) <br>
-
+[Qualidade do Wi-Fi SNR, BER, Interferência e Hidden Node | Análise Prática WiFi | ](https://www.youtube.com/watch?v=ms-NI9pYsPM) <br>
 
 **Mash ZTE**
 
