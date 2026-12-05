@@ -15,6 +15,8 @@ de sites: <br>
 [Ferramenta de conexão de Redes e Banco](https://bytutorial.com/web-tools/test-sql-connectivity) <br>
 [verificarede](http://verificarede.com.br/) - **TOP** <br>
 [Google Pagespeed](https://developers.google.com/speed/pagespeed/insights/?hl=pt-br) - Analisar velocidade do site <br>
+[PesQuisador de endereços MACS](https://whatsmydns.me/pt/mac-address-lookup) - Usado para descobrir fabricante de ativos pelo MAC - [[BASE]] <br> 
+
 
 [IP Subnet Calculator](https://www.calculator.net/ip-subnet-calculator.html?cclass=any&csubnet=27&cip=192.168.0.0&ctype=ipv4&printit=0&x=87&y=21) <br>
 [Calculadora de rede para IPV4 I](https://cidr.xyz/) <br>
