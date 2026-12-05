@@ -45,3 +45,7 @@ Netsh int ip reset <br>
 
 Netsh winsock reset <br>
 
+
+Descobrir mac de outro computador na rede <br>
+
+arp -a | findstr "digite o ip de destino"
