@@ -22,6 +22,7 @@ de sites: <br>
 [Calculadora de rede para IPV4 III](http://jodies.de/ipcalc) <br>
 
 [Ferramentas para rastrear IP](https://blog.hosts.green/rastrear-ip/) <br>
+[Advanced IP scanner](https://www.advanced-ip-scanner.com/br/) - TOP Ferramenta para escanear rede - [[TOP]]   <br>
 [Validar propagação de site e dominio](https://www.whatsmydns.net/) <br>
 [17 ferramentas que todo profissional de TI deveria conhecer](https://dicasdeinfra.com.br/17-ferramentas-que-todo-profissional-de-ti-deveria-conhecer/) <br>
 [Paping](https://code.google.com/archive/p/paping/) - teste de porta <br>
